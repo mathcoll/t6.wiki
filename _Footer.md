@@ -1,1 +1,1 @@
-t6 Technical Api Documentation https://api.internetcollaboratif.info/docs/
+<img src="https://raw.githubusercontent.com/mathcoll/t6/master/public/img/icon.png" alt="t6 icon logo" title="t6 icon logo" align="left" height="32" width="32"/> t6 Technical Api Documentation https://api.internetcollaboratif.info/docs/
