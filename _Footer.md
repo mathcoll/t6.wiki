@@ -1,0 +1,1 @@
+t6 Technical Api Documentation https://api.internetcollaboratif.info/docs/
