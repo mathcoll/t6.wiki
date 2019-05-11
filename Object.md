@@ -1,0 +1,3 @@
+## Objects, sensors and actuators
+Objects are virtual items dedicated to push data to flows. Objects are defined for each Users.
+Objects in t6 are the virtual nodes of your physical devices. They are sending values from their embedded sensors to the Flows. Common cardinality is 1:1; but you can setup multiple Flows for the same Object (a DHT11 sensor handle 'temperature' and 'humidity' for instance). Additionally, you can set a Flow to be feed from multiple Objects.
