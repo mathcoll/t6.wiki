@@ -2,4 +2,7 @@
 
 # t6 - Connect real world Object to Digital Api
 t6 is an "oriented-Data" platform to connect physical Objects with timeseries DB.
-Please referes to CONTRIBUTING.md in case you would like to help :-)
+Please refers to [CONTRIBUTING.md](../../blob/master/CONTRIBUTING.md) in case you would like to help :-)
+
+1. [Installing t6](Installing-t6)
+2. []()
