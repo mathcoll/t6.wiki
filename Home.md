@@ -8,4 +8,10 @@ Please refers to [CONTRIBUTING.md](../../blob/master/CONTRIBUTING.md) in case yo
 2. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/)
 3. [Application Screenshots](Application-Screenshots)
 4. [Security policy](Security-policy)
-5. [Decision Rule](Decision-Rule)
+5. Resources
+    - [Object](Resources/Object)
+    - [Flow](Resources/Flow)
+    - [Dashboard](Resources/Dashboard)
+    - [Snippet](Resources/Snippet)
+    - [Decision Rule](Resources/Decision-Rule)
+    - [Mqtt Topic](Resources/Mqtt-Topic)
