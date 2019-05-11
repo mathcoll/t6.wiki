@@ -1,5 +1,5 @@
 1. [Installing t6](Installing-t6)
-2. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/)
+2. [Technical Api Documentation :link:](https://api.internetcollaboratif.info/docs/)
 3. [Application Screenshots](Application-Screenshots)
 4. [Security policy](Security-policy)
 5. Resources
