@@ -55,8 +55,4 @@ A: Try to set chmod +x to file /var/www/t6/bin/www
 
 Q: Do I need to install sqlite3?
 
-A: sqlite3 is not required and can be disabled in the settings. sqlite3 library to store data is not maintained and become obsolete. You should avoid activating sqlite3.
-
-Q: I got an error trying to install sqlite3, what should I do?
-
-A: Ubuntu and Debian usually have a dedicated nodejs version, try removing "node" and install ```sudo apt-get install nodejs-legacy``` instead, then ```sudo npm install sqlite3@3.0.5```.
+A: Well, NO. Sqlite3 is deprecated. You can't use it anymore since b93fb1a449f19427dc82ba815368cb39ab43a429.
