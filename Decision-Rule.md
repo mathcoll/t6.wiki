@@ -32,9 +32,34 @@ The following _Condition_ will match when a datapoint is POSTed to flow_id _cb51
 
 ## Operators
 _Operators_ allows to compare the value of _Facts_ and so determine when the _Rule_ is matching _Conditions_.
-* isDayTime
-* anormalityChange: _TODO_
-* diffFromPrevious: _TODO_
+* isDayTime: will match only when data-timestamp according to geolocalization is during daylight or not.
+```json
+{"all":[{"fact":"dtepoch","operator":"isDayTime","value":true}]}
+```
+* lastEventGreaterThanInclusive: will match only when last event occurs more than the threashold value in seconds.
+```json
+{"all":[{"fact":"value","operator":"lastEventGreaterThanInclusive","value":3600}]}
+```
+* lastEventLessThanInclusive: will match only when last event occurs less than the threashold value in seconds.
+```json
+{"all":[{"fact":"value","operator":"lastEventLessThanInclusive","value":3600}]}
+```
+* anomalyGreaterThanInclusive: will match only when measured value is greater than predicted value.
+```json
+{"all":[{"fact":"value","operator":"anomalyGreaterThanInclusive","value":1234}]}
+```
+* anomalyLessThanInclusive: will match only when measured value is less than predicted value.
+```json
+{"all":[{"fact":"value","operator":"anomalyLessThanInclusive","value":1234}]}
+```
+* changeGreaterThanInclusive: will match only when the difference in time with previous value is greater than threashold value in seconds
+```json
+{"all":[{"fact":"value","operator":"changeGreaterThanInclusive","value":1234}]}
+```
+* changeLessThanInclusive: changeLessThanInclusive: will match only when the difference between in time with previous value is less than threashold value in seconds
+```json
+{"all":[{"fact":"value","operator":"changeLessThanInclusive","value":1234}]}
+```
 * All logical Math operators listed: https://github.com/CacheControl/json-rules-engine/blob/master/docs/rules.md#operators
 
 ## Actions
