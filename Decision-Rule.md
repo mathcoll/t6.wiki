@@ -1,13 +1,13 @@
 _Decision-Rule_ is the event-based engine that trigger _Actions_ following matching _Conditions_. Engine is watching for fact matching conditions on payloads coming from datapoint POST, and handle Action(s) according to rules.
 
 ## Fact
-The fact is actually the payload POSTed to datapoint endpoint. This contains some attributes that can be used in the matching _Cnoditions_
-* user_id
-* environment
-* dtepoch
-* value
-* flow
-* datetime
+The fact is actually the payload POSTed to datapoint endpoint. This contains some attributes that can be used in the matching _Conditions_
+* **user_id**
+* **environment**
+* **dtepoch**
+* **value**
+* **flow**
+* **datetime**
 
 ## Conditions matching operators
 _Conditions_ supports combination by using _all_ and _any_ boolean operators. This give the ability for _Rules_ to match multiple complex _Conditions_.
@@ -32,31 +32,31 @@ The following _Condition_ will match when a datapoint is POSTed to flow_id _cb51
 
 ## Operators
 _Operators_ allows to compare the value of _Facts_ and so determine when the _Rule_ is matching _Conditions_.
-* isDayTime: will match only when data-timestamp according to geolocalization is during daylight or not.
+* **isDayTime**: will match only when data-timestamp according to geolocalization is during daylight or not.
 ```json
 {"all":[{"fact":"dtepoch","operator":"isDayTime","value":true}]}
 ```
-* lastEventGreaterThanInclusive: will match only when last event occurs more than the threashold value in seconds.
+* **lastEventGreaterThanInclusive**: will match only when last event occurs more than the threashold value in seconds.
 ```json
 {"all":[{"fact":"value","operator":"lastEventGreaterThanInclusive","value":3600}]}
 ```
-* lastEventLessThanInclusive: will match only when last event occurs less than the threashold value in seconds.
+* **lastEventLessThanInclusive**: will match only when last event occurs less than the threashold value in seconds.
 ```json
 {"all":[{"fact":"value","operator":"lastEventLessThanInclusive","value":3600}]}
 ```
-* anomalyGreaterThanInclusive: will match only when measured value is greater than predicted value.
+* **anomalyGreaterThanInclusive**: will match only when measured value is greater than predicted value.
 ```json
 {"all":[{"fact":"value","operator":"anomalyGreaterThanInclusive","value":1234}]}
 ```
-* anomalyLessThanInclusive: will match only when measured value is less than predicted value.
+* **anomalyLessThanInclusive**: will match only when measured value is less than predicted value.
 ```json
 {"all":[{"fact":"value","operator":"anomalyLessThanInclusive","value":1234}]}
 ```
-* changeGreaterThanInclusive: will match only when the difference in time with previous value is greater than threashold value in seconds
+* **changeGreaterThanInclusive**: will match only when the difference in time with previous value is greater than threashold value in seconds
 ```json
 {"all":[{"fact":"value","operator":"changeGreaterThanInclusive","value":1234}]}
 ```
-* changeLessThanInclusive: changeLessThanInclusive: will match only when the difference between in time with previous value is less than threashold value in seconds
+* **changeLessThanInclusive**: will match only when the difference between in time with previous value is less than threashold value in seconds
 ```json
 {"all":[{"fact":"value","operator":"changeLessThanInclusive","value":1234}]}
 ```
