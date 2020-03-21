@@ -60,6 +60,14 @@ _Operators_ allows to compare the value of _Facts_ and so determine when the _Ru
 ```json
 {"all":[{"fact":"value","operator":"changeLessThanInclusive","value":1234}]}
 ```
+* **sentimentScoreGreaterThanInclusive**: Compare the value (must be set as string) with the sentiment score
+```json
+{"all":[{"fact":"value","operator":"sentimentScoreGreaterThanInclusive","value":2}]}
+```
+* **sentimentScoreLessThanInclusive**: Compare the value (must be set as string) with the sentiment score
+```json
+{"all":[{"fact":"value","operator":"sentimentScoreLessThanInclusive","value":-1}]}
+```
 * All logical Math operators listed: https://github.com/CacheControl/json-rules-engine/blob/master/docs/rules.md#operators
 
 ## Actions
