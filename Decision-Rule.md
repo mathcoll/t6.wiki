@@ -36,38 +36,57 @@ _Operators_ allows to compare the value of _Facts_ and so determine when the _Ru
 ```json
 {"all":[{"fact":"dtepoch","operator":"isDayTime","value":true}]}
 ```
+
 * **lastEventGreaterThanInclusive**: will match only when last event occurs more than the threashold value in seconds.
 ```json
 {"all":[{"fact":"value","operator":"lastEventGreaterThanInclusive","value":3600}]}
 ```
+
 * **lastEventLessThanInclusive**: will match only when last event occurs less than the threashold value in seconds.
 ```json
 {"all":[{"fact":"value","operator":"lastEventLessThanInclusive","value":3600}]}
 ```
+
 * **anomalyGreaterThanInclusive**: will match only when measured value is greater than predicted value.
 ```json
 {"all":[{"fact":"value","operator":"anomalyGreaterThanInclusive","value":1234}]}
 ```
+
 * **anomalyLessThanInclusive**: will match only when measured value is less than predicted value.
 ```json
 {"all":[{"fact":"value","operator":"anomalyLessThanInclusive","value":1234}]}
 ```
+
 * **changeGreaterThanInclusive**: will match only when the difference in time with previous value is greater than threashold value in seconds
 ```json
 {"all":[{"fact":"value","operator":"changeGreaterThanInclusive","value":1234}]}
 ```
+
 * **changeLessThanInclusive**: will match only when the difference between in time with previous value is less than threashold value in seconds
 ```json
 {"all":[{"fact":"value","operator":"changeLessThanInclusive","value":1234}]}
 ```
+
 * **sentimentScoreGreaterThanInclusive**: Compare the value (must be set as string) with the sentiment score
 ```json
 {"all":[{"fact":"value","operator":"sentimentScoreGreaterThanInclusive","value":2}]}
 ```
+
 * **sentimentScoreLessThanInclusive**: Compare the value (must be set as string) with the sentiment score
 ```json
 {"all":[{"fact":"value","operator":"sentimentScoreLessThanInclusive","value":-1}]}
 ```
+
+* **distanceGreaterThan**: Return true when the distance (in meters) from the object is farest from the lat/lon defined in payload position.
+```json
+{"all":[{"fact":"value","operator":"distanceGreaterThan","value":100}]}
+```
+
+* **distanceLessThan**: Return true when the distance (in meters) from the object is closer from the lat/lon defined in payload position.
+```json
+{"all":[{"fact":"value","operator":"distanceLessThan","value":100}]}
+```
+
 * All logical Math operators listed: https://github.com/CacheControl/json-rules-engine/blob/master/docs/rules.md#operators
 
 ## Actions
