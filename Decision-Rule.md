@@ -32,7 +32,8 @@ The following _Condition_ will match when a datapoint is POSTed to flow_id _cb51
 
 ## Operators
 _Operators_ allows to compare the value of _Facts_ and so determine when the _Rule_ is matching _Conditions_.
-* **isDayTime**: will match only when data-timestamp according to geolocalization is during daylight or not.
+
+* **isDayTime**: will match only when data-timestamp according to geolocalization is during daylight.
 ```json
 {"all":[{"fact":"dtepoch","operator":"isDayTime","value":true}]}
 ```
