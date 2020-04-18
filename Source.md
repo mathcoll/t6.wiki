@@ -11,7 +11,7 @@ First of all, the OTA library and a basic code must be [uploaded manually to the
 
 #### Create Source Arduino code on t6
 From t6 UI you can add any Source in the appropriate t6 section in the menu:
-![Source menu](./source-menu.png)
+![source-menu](https://user-images.githubusercontent.com/209785/79632043-1a376100-815d-11ea-85ba-6209c514d8f8.png)
 
 #### Link Source to multiple Objects
 ##### Preparing the Objects
