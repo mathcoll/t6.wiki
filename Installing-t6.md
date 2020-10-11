@@ -27,6 +27,7 @@ You can add the server running as a service, tested with Ubuntu and Debian:
 ```console
 $ sudo ln -s /var/www/t6/etc/init.d/t6 /etc/init.d/t6
 ```
+
 * And then, start _t6_ using:
 ```console
 $ sudo /etc/init.d/t6 (re)start|stop|status
@@ -51,7 +52,7 @@ Database will contains the following measurements:
 ## t6 Troobleshooting after installation
 Q: ```sudo /etc/init.d/t6 start``` does not return any output, what should I do?
 
-A: Try to set chmod +x to file /var/www/t6/bin/www
+A: Try to set chmod +x to file /var/www/t6/bin/www and then, have a look at log files. Please note "logLevel" should be "LOG|DEBUG|INFO|WARNING|ERROR" to turn ALL debug mode.
 
 Q: Do I need to install sqlite3?
 

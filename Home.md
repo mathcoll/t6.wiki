@@ -3,6 +3,8 @@
 ## t6 - Connect real world Object to Digital Api
 t6 is an "oriented-Data" platform to connect physical Objects with time series DB.
 
+<img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 logo" title="t6" />
+
 1. [Installing t6](Installing-t6)
 2. [Technical Api Documentation :link:](https://api.internetcollaboratif.info/docs/)
 3. [Application Screenshots](Application-Screenshots)

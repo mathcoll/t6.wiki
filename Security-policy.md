@@ -6,5 +6,6 @@ t6 implement various level of security:
 * POSTing to timeseries allows both __signed then encrypted payloads__;
 * Optionally, __signature and/or encryption can be required__ from a _Flow_;
 * Rule based events can send data to __Mqtt using encryption__;
-* User __passwords are bcrypt-hashed__ in databased; at least not in clear;
+* User __passwords are bcrypt-hashed__ in database; at least not in clear;
 * User __passwords recovery__ process is secured, but still can be improved when the User set it's own password and Post data;
+* t6 is using multiple private certificates to run __DKIM on email sending__,  Firebase __FCM certificate__;
