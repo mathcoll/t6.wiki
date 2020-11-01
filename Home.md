@@ -12,9 +12,9 @@ t6 is an "oriented-Data" platform to connect physical Objects with time series D
 5. Resources
     - [Object](Object)
     - [Flow](Flow)
-    - [Data Types](Data-Types)
+       - [Data Types](Data-Types)
     - [Dashboard](Dashboard)
     - [Snippet](Snippet)
     - [Decision Rule](Decision-Rule)
     - [Sources & Over The Air (OTA)](Source)
-    - [Mqtt Topic](Mqtt-Topic)
+6. [Mqtt Topic](Mqtt-Topic) (undocumented)
