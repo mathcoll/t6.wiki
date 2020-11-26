@@ -1,5 +1,5 @@
 ## Exploratory Data Analysis (EDA)
-t6 comes with and handful set of EDA apis.
+t6 comes with and handfull set of EDA apis.
 Today the implementation is still in progress but give the opportunity to begin Exploring timeseries datapoints from a specific flow.
 
 ### Non graphical output
@@ -13,6 +13,7 @@ Today the implementation is still in progress but give the opportunity to begin 
 
 ### Graphical output
 #### Frequency shape distribution
+This graph is not yet accurate, but it aims to illustrate the intent. :-) any support would be appreciated. :-)
 ![exploration-frequency](https://user-images.githubusercontent.com/209785/100387298-0e334c00-3028-11eb-8a97-69c003d59245.png)
 
 #### Boxplot
