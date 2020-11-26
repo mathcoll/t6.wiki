@@ -1,4 +1,6 @@
 # t6 Installation
+
+t6 comes with a nodejs server t ohandle Rest Api and UI rendering.
 ```console
 Install node (if needed): https://nodejs.org/en/
 Install npm (if needed): https://github.com/npm/npm
@@ -6,7 +8,7 @@ Install npm (if needed): https://github.com/npm/npm
 
 _Do not use sudo/root to install t6, this is not necessary_ and not recommended.
 ```console
-$ git clone https://github.com/mathcoll/t6.git ./t6 & cd ./t6
+$ git clone https://github.com/mathcoll/t6.git & cd ./t6
 $ npm install
 $ rename "settings-hostname.js" according to your server _hostname_ and edit the file.
 $ rename "rules-hostname.js" according to your server _hostname_.
@@ -17,6 +19,7 @@ $ rename "db-hostname.json" according to your server _hostname_.
 ```console
 $ hostname
 ```
+_Note : _ Any more elegant way to manage server enviroment is welcome. :-)
 
 Please have a look at the options in _settings-hostname.js_, there are some secrets to be customized.
 
