@@ -2,12 +2,12 @@
 2. [Technical Api Documentation :link:](https://api.internetcollaboratif.info/docs/)
 3. [Application Screenshots](Application-Screenshots)
 4. [Security policy](Security-policy)
-5. Resources
+5. 6 major Resources
     - [Object](Object)
     - [Flow](Flow)
     - [Dashboard](Dashboard)
     - [Snippet](Snippet)
     - [Decision Rule](Decision-Rule)
     - [Sources & Over The Air (OTA)](Source)
-    - [Mqtt Topic](Mqtt-Topic)
-    - [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
+6. [Mqtt Topic](Mqtt-Topic)
+7. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)

@@ -18,3 +18,4 @@ t6 is an "oriented-Data" platform to connect physical Objects with time series D
     - [Decision Rule](Decision-Rule)
     - [Sources & Over The Air (OTA)](Source)
 6. [Mqtt Topic](Mqtt-Topic) (undocumented)
+7. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
