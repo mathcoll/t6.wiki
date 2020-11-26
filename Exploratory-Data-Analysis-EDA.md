@@ -14,6 +14,7 @@ Today the implementation is still in progress but give the opportunity to begin 
 ### Graphical output
 #### Frequency shape distribution
 #### Boxplot
+![exploration-boxplot](https://user-images.githubusercontent.com/209785/100387072-6c136400-3027-11eb-917f-7ddc06d6ffcd.png)
 
 ### TimeSeries decomposition
 (to come later)
