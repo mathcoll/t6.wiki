@@ -13,6 +13,8 @@ Today the implementation is still in progress but give the opportunity to begin 
 
 ### Graphical output
 #### Frequency shape distribution
+![exploration-frequency](https://user-images.githubusercontent.com/209785/100387298-0e334c00-3028-11eb-8a97-69c003d59245.png)
+
 #### Boxplot
 ![exploration-boxplot](https://user-images.githubusercontent.com/209785/100387072-6c136400-3027-11eb-917f-7ddc06d6ffcd.png)
 
