@@ -1,4 +1,3 @@
-## t6 security policy
 t6 implement various level of security:
 * __JWT and signed token__ (Token lifetime can be setup in configuration file, but suggested to be short);
 * POSTing to timeseries endpoints allows __signed payloads__ (with a shared secret) to check and verify sender;

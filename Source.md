@@ -1,20 +1,19 @@
-## Sources & Over The Air (OTA)
 Sources are the Arduino sketches that can be uploaded to Objects using Over The Air (OTA) library.
 t6 is able to create Arduino esp8266 sketches, build them and upload them disrectly to nodeMCU Arduino board using Wifi and OTA library on port 2866.
 This feature is at an early stage and is not fully released. Use it at your own risk :-).
 
-### Deploying your Arduino source code to multiple Objects
+# Deploying your Arduino source code to multiple Objects
 
-#### Preparing the Arduino board to use OTA
+# Preparing the Arduino board to use OTA
 The ESP and the computer must be connected to the same network.
 First of all, the OTA library and a basic code must be [uploaded manually to the Arduino Board](https://arduino-esp8266.readthedocs.io/en/latest/ota_updates/readme.html#application-example). 
 
-#### Create Source Arduino code on t6
+# Create Source Arduino code on t6
 From t6 UI you can add any Source in the appropriate t6 section in the menu:
 ![source-menu](https://user-images.githubusercontent.com/209785/79632043-1a376100-815d-11ea-85ba-6209c514d8f8.png)
 
-#### Link Source to multiple Objects
-##### Preparing the Objects
+# Link Source to multiple Objects
+## Preparing the Objects
 Objects using OTA require to have multiple additional attributes: `ipv4` (this one is easy, it is a valid ip adress), a `source_id` (it must refers to a valid source_id from t6 platform), a `source_version_id` (by default version should be "0") and a valid `FQBN` (a string using the following format) :
 esp8266com:esp8266:d1:xtal=80,vt=flash,exception=disabled,eesz=4M,ip=lm2f,dbg=Disabled,lvl=None____,wipe=none,baud=460800
 ```
@@ -172,7 +171,7 @@ SSLTLS_MEMHTTP_CLIENTHTTP_SERVERCOREWIFIHTTP_UPDATEUPDATEROTAOOM    => SSL+TLS_M
 ```
 
 
-#### Build Arduino file
+# Build Arduino file
 
 
-#### Deploy Over The Air
+# Deploy Over The Air

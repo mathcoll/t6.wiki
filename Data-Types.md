@@ -1,4 +1,4 @@
-## Data Types
+# Data Types in t6
 
 ```
                ________________t6 Data Types_________________              

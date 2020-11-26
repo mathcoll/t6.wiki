@@ -1,4 +1,4 @@
-## t6 Installation
+# t6 Installation
 ```console
 Install node (if needed): https://nodejs.org/en/
 Install npm (if needed): https://github.com/npm/npm
