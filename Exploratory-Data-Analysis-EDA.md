@@ -14,6 +14,8 @@ Today the implementation is still in progress but give the opportunity to begin 
 ## Frequency shape distribution
 This graph is not yet accurate, but it aims to illustrate the intent. :-) any support would be appreciated. :-)
 ![exploration-frequency](https://user-images.githubusercontent.com/209785/100387298-0e334c00-3028-11eb-8a97-69c003d59245.png)
+## Loess
+![exploration-loess](https://user-images.githubusercontent.com/209785/102655632-e8a2e980-4172-11eb-9b1b-498f6a936c71.png)
 
 ## Boxplot
 ![exploration-boxplot](https://user-images.githubusercontent.com/209785/100387072-6c136400-3027-11eb-917f-7ddc06d6ffcd.png)
