@@ -50,7 +50,7 @@ E.g:
 ```json
 "preprocessor": [
         {
-            "name": "validation",
+            "name": "validate",
             "test": "isEmail"
         }
     ]
