@@ -1,12 +1,14 @@
 # t6 Installation
+## Install dependencies
+t6 require the following packages running:
+* [Influxdb](https://docs.influxdata.com/influxdb/v1.8/introduction/install/) - v1.8.x are known to be working fine.
+* [Telegraf](https://docs.influxdata.com/telegraf/v1.18/introduction/installation/) *optional* - v1.18 is known to be working fine.
+* [nodejs](https://nodejs.org/en/) - the latest available version should be great
+* [npm](https://github.com/npm/npm) - the latest available version should be great
 
-t6 comes with a nodejs server t ohandle Rest Api and UI rendering.
-```console
-Install node (if needed): https://nodejs.org/en/
-Install npm (if needed): https://github.com/npm/npm
-```
+## Install t6
+_Do not use sudo/root to install t6, this is not necessary_, and so, not recommended.
 
-_Do not use sudo/root to install t6, this is not necessary_ and not recommended.
 ```console
 $ git clone https://github.com/mathcoll/t6.git & cd ./t6
 $ npm install
@@ -16,40 +18,48 @@ $ rename "sensors-hostname.js" according to your server _hostname_.
 $ rename "db-hostname.json" according to your server _hostname_.
 ```
 :sparkles: On linux, to identify your hostname, you can run the following command:
+
 ```console
 $ hostname
 ```
-_Note : _ Any more elegant way to manage server enviroment is welcome. :-)
 
 Please have a look at the options in _settings-hostname.js_, there are some secrets to be customized.
 
 
 ## t6 as a startup service (Linux)
+There are probably better way and more modern service implementation. Please sahre any alternative options. 
+_Note:_ :sparkles: Any more elegant way to manage server enviroment is welcome. :-)
+
 You can add the server running as a service, tested with Ubuntu and Debian:
 * First: install the server as service:
+
 ```console
 $ sudo ln -s /var/www/t6/etc/init.d/t6 /etc/init.d/t6
 ```
 
 * And then, start _t6_ using:
+
 ```console
 $ sudo /etc/init.d/t6 (re)start|stop|status
 ```
 
 * Finally, set the service to run at startup: 
+
 ```console
 $ sudo update-rc.d t6 defaults
 ```
 
 ## t6 timeseries settings
 Once the setting are done, you can initialize the influxDb databases:
+
 ```console
 CREATE DATABASE "t6"
+CREATE RETENTION POLICY "quota7d" on "t6" DURATION 7d REPLICATION 1 SHARD DURATION 1d
 ```
 Database will contains the following measurements:
 * _data_: All timeseries for measures; 
 * _events_: events happening in t6 Api; not really used, except for few logs;
-* _requests_: Allows to manage quotas and limits;
+* _requests_: Allows to manage quotas and limits; this is the one using the _quota7d_ retention policy
 
 
 ## t6 Troobleshooting after installation

@@ -7,7 +7,7 @@ On t6, the Sensor Fusion module is at an early stage (means beta version) and no
 # Data transformation
 T6 implement a preprocessor allowing both _transformation_ and _validation_ modules.
 
-## Transformation options
+## Transformation processors
 Incoming values posted to _Flows_ can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The transformers are the following :
 * camelCase
@@ -40,7 +40,7 @@ E.g:
     ]
 ```
 
-## Validation options
+## Validation processors
 Validation on preprocessor aims to validate the value POSTed and reject storage in case the value does not fit the validation _test_.
 Validation allows _Rule engine_ to follow up on the value.
 The validation are the following :
