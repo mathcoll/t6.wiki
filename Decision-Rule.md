@@ -2,12 +2,17 @@ _Decision-Rule_ is the event-based engine that trigger _Actions_ following match
 
 # Fact
 The fact is actually the payload POSTed to datapoint endpoint. This contains some attributes that can be used in the matching _Conditions_
-* **user_id**
-* **environment**
-* **dtepoch**
-* **value**
-* **flow**
+* **datatype**: This can take one of the following value: "integer", "time", "date", "float", "json", "geo", "string", "boolean" [see Data-Types page](Data-Types)
 * **datetime**
+* **dtepoch**: The timestamp
+* **environment**: Either "production" or "development" depending on your settings
+* **flow**: The Flow uuid-v4
+* **latitude**: (optional) latitude coming from your payload
+* **longitude**: (optional) longitude coming from your payload
+* **object_id**: (optional) Object uuid-v4 from the payload
+* **text**: (optional) Object text meta from the payload
+* **user_id**: Your own user id (uuid-v4)
+* **value**: The measurement/value from the payload
 
 # Conditions matching operators
 _Conditions_ supports combination by using _all_ and _any_ boolean operators. This give the ability for _Rules_ to match multiple complex _Conditions_.

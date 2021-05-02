@@ -27,7 +27,8 @@ Please have a look at the options in _settings-hostname.js_, there are some secr
 
 
 ## t6 as a startup service (Linux)
-There are probably better way and more modern service implementation. Please sahre any alternative options. 
+There are probably better way and more modern service implementation. Please sahre any alternative options.
+
 _Note:_ :sparkles: Any more elegant way to manage server enviroment is welcome. :-)
 
 You can add the server running as a service, tested with Ubuntu and Debian:
