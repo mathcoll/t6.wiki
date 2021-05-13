@@ -2,27 +2,26 @@
 
 ## t6 - Connect real world Object to Digital Api
 t6 is an "oriented-Data" platform to connect physical Objects with time series DB.
+Datapoints on _t6_ are following the graph bellow :
 
-<img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 logo" title="t6" />
+<img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 Main Process" />
 
-1. [Installing t6](Installing-t6)
-1. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/) :link:
-1. [Application Screenshots](Application-Screenshots)
-1. [Security policy](Security-policy)
-1. 6 major Resources
-    - [Object](Object)
-    - [Flow](Flow)
-       - [Data Types](Data-Types)
-    - [Dashboard](Dashboard)
-    - [Snippet](Snippet)
-    - [Decision Rule](Decision-Rule)
-    - [Sources & Over The Air (OTA)](Source)
-1. Other Resources
-    - [Data-Types](Data-Types)
-    - [Units](Units)
-    - [Users](Users)
-    - [UIs](UIs)
-1. [Mqtt Topic](Mqtt-Topic)
-1. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
-1. [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)
-1. [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
+
+## 1 Preprocessor
+Preprocessor aims to transform incoming datapoint before any other rule.
+More details on [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion).
+
+## 2 Timeseries Db
+This timeserie is the main storage of each Datapoints coming inito _t6_.
+Every series in Database is having its own [Data-Types](Data-Types) according to the measurements you needs.
+
+## (3) Optional InfluxData Cloud
+An additional Data storage is available (as beta). The setting can be set directly on the [Flow](Flow) or from the Payload when adding new Datapoint.
+More details on [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
+
+## 4 Rule Engine & Outputs
+More details on [Decision Rule](Decision-Rule).
+
+## 5 Data Analysis
+More details on [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA).
+
