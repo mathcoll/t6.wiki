@@ -25,3 +25,4 @@ t6 is an "oriented-Data" platform to connect physical Objects with time series D
 1. [Mqtt Topic](Mqtt-Topic)
 1. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
 1. [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)
+1. [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
