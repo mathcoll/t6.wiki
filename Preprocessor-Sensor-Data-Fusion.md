@@ -10,7 +10,7 @@ On t6, the Sensor Fusion module is at an early stage (means beta version) and no
 Incoming values posted to _Flows_ can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The transformers are the following :
 
-| DataType        |:             Example input           :|:             Example output                       :|
+| DataType        |              Example input            |              Example output                        |
 | --------------- | ------------------------------------- | -------------------------------------------------- |
 | camelCase       | Consequatur quis veniam natus ut qui. | consequaturQuisVeniamNatusUtQui                    |
 | capitalCase     | Consequatur quis veniam natus ut qui. | Consequatur Quis Veniam Natus Ut Qui               |
@@ -24,7 +24,7 @@ The transformers are the following :
 | sentenceCase    | Consequatur quis veniam natus ut qui. | Consequatur quis veniam natus ut qui               |
 | snakeCase       | Consequatur quis veniam natus ut qui. | consequatur_quis_veniam_natus_ut_qui               |
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
-| aes-256-cbc     | Consequatur quis veniam natus ut qui. | _en encrypted string depending on your secret key_ |
+| aes-256-cbc     | Consequatur quis veniam natus ut qui. | _an encrypted string depending on your secret key_ |
 
 On the POST /data/${flow_id}/ payload, the _preprocessor_ attribute (optional) is added and contains an array of preprocessors.
 Each [Flow](Flow) can have the same _preprocessor_ attribute. Payload _preprocessor_ is overwritting the Flow.
