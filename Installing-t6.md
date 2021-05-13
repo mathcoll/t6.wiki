@@ -1,10 +1,13 @@
 # t6 Installation
+
 ## Install dependencies
 t6 require the following packages running:
 * [Influxdb](https://docs.influxdata.com/influxdb/v1.8/introduction/install/) - v1.8.x are known to be working fine.
 * [Telegraf](https://docs.influxdata.com/telegraf/v1.18/introduction/installation/) *optional* - v1.18 is known to be working fine.
 * [nodejs](https://nodejs.org/en/) - the latest available version should be great
 * [npm](https://github.com/npm/npm) - the latest available version should be great
+
+Note that t6 is able to store Datapoints also to [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
 
 ## Install t6
 _Do not use sudo/root to install t6, this is not necessary_, and so, not recommended.
