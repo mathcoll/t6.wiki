@@ -84,16 +84,15 @@ E.g:
 
 ## Sanitize  processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
-_Note_ This sanitization is forced from the system according to the [Flow](Flow).
+
+_Note_ This sanitization is forced from the system according to the [Flow](Flow) but you can add it manually as well if you'd need to sanitize prior any other processor.
 
 E.g: 
 ```json
 "preprocessor": [
         {
             "name": "sanitize",
-            "type": "distance",
-            "from": "km",
-            "to": "m"
+            "datatype": "float"
         }
     ]
 ```
