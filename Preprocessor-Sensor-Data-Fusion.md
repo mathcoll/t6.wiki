@@ -1,6 +1,10 @@
 _Preprocessor & Sensor-Data-Fusion_ 
 
-T6 implement a preprocessor allowing both _transformation_ and _validation_ modules.
+_t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
+
+Each [Flow](Flow) can contain the _preprocessor_ attribute (optional) as an array of preprocessor(s).
+Or, by adding a Datapoint, the payload can have this _preprocessor_ attribute as well.
+Payload _preprocessor_ is overwritting the Flow when both are having the attribute.
 
 # Sensor Fusion
 Sensor Fusion is the process of merging multiple values together.
@@ -26,8 +30,7 @@ The transformers are the following :
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
 | aes-256-cbc     | Consequatur quis veniam natus ut qui. | _an encrypted string depending on your secret key_ |
 
-On the POST /data/${flow_id}/ payload, the _preprocessor_ attribute (optional) is added and contains an array of preprocessors.
-Each [Flow](Flow) can have the same _preprocessor_ attribute. Payload _preprocessor_ is overwritting the Flow.
+In the case of mode="aes-256-cbc", the payload must contains an extra attribute: "object_id" with the value of the [Object](Object) containing the secret.
 
 E.g: 
 ```json
@@ -35,16 +38,12 @@ E.g:
         {
             "name": "transform",
             "mode": "snakeCase"
-        },
-        {
-            "name": "transform",
-            "mode": "upperCase"
         }
     ]
 ```
 
 ## Validation processors
-Validation on preprocessor aims to validate the value POSTed and reject storage in case the value does not fit the validation _test_.
+Validation on preprocessor aims to validate the value POSTed and reject from any storage in case the value does not pass validation _test_.
 Validation allows _Rule engine_ to follow up on the value.
 The validation are the following :
 * isEmail
@@ -61,7 +60,7 @@ E.g:
 ```
 
 ## Convert  processors
-The convert preprocessor is a very simple unit converter for the main units :
+The convert preprocessor is a very simple unit converter for the main following units :
 * time
 * distance
 * mass
@@ -85,7 +84,7 @@ E.g:
 ## Sanitize  processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
 
-_Note_ This sanitization is forced from the system according to the [Flow](Flow) but you can add it manually as well if you'd need to sanitize prior any other processor.
+_Note_: This sanitization is forced from the system according to the [Flow](Flow), but you can add it manually as well if you'd need to sanitize prior any other processor.
 
 E.g: 
 ```json
@@ -102,3 +101,4 @@ An additional attribute can be added when Adding a Datapoint to _t6_ and contain
 E.g: 
 ```json
 "data_type": "e7dbdc23-5fa8-4083-b3ec-bb99c08a2a35",
+```
