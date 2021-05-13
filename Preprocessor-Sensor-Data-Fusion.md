@@ -56,3 +56,47 @@ E.g:
         }
     ]
 ```
+
+## Convert  processors
+The convert preprocessor is a very simple unit converter for the main units :
+* time
+* distance
+* mass
+* volume
+* storage
+* things
+* temperature
+
+E.g: 
+```json
+"preprocessor": [
+        {
+            "name": "convert",
+            "type": "distance",
+            "from": "km",
+            "to": "m"
+        }
+    ]
+```
+
+## Sanitize  processors
+The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
+_Note_ This sanitization is forced from the system according to the [Flow](Flow).
+
+E.g: 
+```json
+"preprocessor": [
+        {
+            "name": "sanitize",
+            "type": "distance",
+            "from": "km",
+            "to": "m"
+        }
+    ]
+```
+
+An additional attribute can be added when Adding a Datapoint to _t6_ and containing the uuiv-v4 of the corresponding DataType. In this case the (automatically added) Sanitization will use the specified [Datatype](Data-Types).
+
+E.g: 
+```json
+"data_type": "e7dbdc23-5fa8-4083-b3ec-bb99c08a2a35",
