@@ -17,6 +17,7 @@ t6 is an "oriented-Data" platform to connect physical Objects with time series D
     - [Snippet](Snippet)
     - [Decision Rule](Decision-Rule)
     - [Sources & Over The Air (OTA)](Source)
+
 6- Other Resources
     - [Data-Types](Data-Types)
     - [Units](Units)
