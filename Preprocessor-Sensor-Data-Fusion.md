@@ -1,12 +1,11 @@
-_Preprocessor & Sensor-Data-Fusion_ 
-
+# _Preprocessor & Sensor-Data-Fusion_ 
 _t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
 
 Each [Flow](Flow) can contain the _preprocessor_ attribute (optional) as an array of preprocessor(s).
 Or, by adding a Datapoint, the payload can have this _preprocessor_ attribute as well.
 Payload _preprocessor_ is overwritting the Flow when both are having the attribute.
 
-# Sensor Fusion
+## Sensor Fusion
 Sensor Fusion is the process of merging multiple values together.
 On t6, the Sensor Fusion module is at an early stage (means beta version) and not really advanced yet.
 
