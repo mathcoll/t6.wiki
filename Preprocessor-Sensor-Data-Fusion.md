@@ -45,8 +45,15 @@ E.g:
 Validation on preprocessor aims to validate the value POSTed and reject from any storage in case the value does not pass validation _test_.
 Validation allows _Rule engine_ to follow up on the value.
 The validation are the following :
-* isEmail
-* _no other yet... to come later_
+| test          |              Example input            |              Result                                |
+| ------------- | ------------------------------------- | -------------------------------------------------- |
+| isEmail       | rejectedEmail@______domain.com        | Will be rejected due to invalid domain name        |
+| isAscii       | Rejected char 😀                      | Will be rejected due to invalid character          |
+| isBase32      | aBCDE23=                              | Will be rejected                                   |
+| isBase58      | aBCDE23=                              | Will be rejected                                   |
+| isBase64      | aBCDE23==                             | Will be rejected                                   |
+| isBIC         | ABC-FR23GHI                           | Will be rejected                                   |
+| isBoolean     | Truez                                 | Will be rejected                                   |
 
 E.g: 
 ```json
