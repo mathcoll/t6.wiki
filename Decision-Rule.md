@@ -1,7 +1,7 @@
-_Decision-Rule_ is the event-based engine that trigger _Actions_ following matching _Conditions_. Engine is watching for fact matching conditions on payloads coming from datapoint POST, and handle Action(s) according to rules.
+_Decision-Rule_ is the event-based engine that trigger _Actions_ following matching _Conditions_. Engine is watching for fact matching conditions on payloads coming from [Datapoint](Datapoint) POST, and handle Action(s) according to rules.
 
 # Fact
-The fact is actually the payload POSTed to datapoint endpoint. This contains some attributes that can be used in the matching _Conditions_
+The fact is actually the payload POSTed to [Datapoint](Datapoint) endpoint. This contains some attributes that can be used in the matching _Conditions_
 * **datatype**: This can take one of the following value: "integer", "time", "date", "float", "json", "geo", "string", "boolean" [see Data-Types page](Data-Types)
 * **datetime**
 * **dtepoch**: The timestamp

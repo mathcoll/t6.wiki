@@ -1,5 +1,5 @@
-Sources are the Arduino sketches that can be uploaded to Objects using Over The Air (OTA) library.
-t6 is able to create Arduino esp8266 sketches, build them and upload them disrectly to nodeMCU Arduino board using Wifi and OTA library on port 2866.
+Sources are the Arduino sketches that can be uploaded to [Objects](Object) using Over The Air (OTA) library.
+_t6_ is able to create Arduino esp8266 sketches, build them and upload them disrectly to nodeMCU Arduino board using Wifi and OTA library on port 2866.
 This feature is at an early stage and is not fully released. Use it at your own risk :-).
 
 # Deploying your Arduino source code to multiple Objects
