@@ -1,0 +1,1 @@
+A DataPoint is a fact, a measure coming from a Sensor at a precise moment of time. Once multiple Datapoints are stored, it become a serie Datapoints, hence the timeseries reference. :-)
