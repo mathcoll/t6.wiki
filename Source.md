@@ -8,7 +8,7 @@ This feature is at an early stage and is not fully released. Use it at your own 
 The ESP and the computer must be connected to the same network.
 First of all, the OTA library and a basic code must be [uploaded manually to the Arduino Board](https://arduino-esp8266.readthedocs.io/en/latest/ota_updates/readme.html#application-example). 
 
-# Create Source Arduino code on t6
+# Create Source Arduino code on t6
 From t6 UI you can add any Source in the appropriate t6 section in the menu:
 ![source-menu](https://user-images.githubusercontent.com/209785/79632043-1a376100-815d-11ea-85ba-6209c514d8f8.png)
 
@@ -171,7 +171,7 @@ SSLTLS_MEMHTTP_CLIENTHTTP_SERVERCOREWIFIHTTP_UPDATEUPDATEROTAOOM    => SSL+TLS_M
 ```
 
 
-# Build Arduino file
+# Build Arduino file
 
 
 # Deploy Over The Air
