@@ -1,5 +1,5 @@
 1. [Installing t6](Installing-t6)
-1. 6 major Resources
+1. 6 main Resources
     - [Object](Object)
     - [Flow](Flow)
     - [Dashboard](Dashboard)

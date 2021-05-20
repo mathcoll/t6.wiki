@@ -1,4 +1,4 @@
-t6 implement various level of security:
+## Various level of security
 * __JWT and signed token__ (Token lifetime can be setup in configuration file, but suggested to be short);
 * POSTing to timeseries endpoints allows __signed payloads__ (with a shared secret) to check and verify sender;
 * POSTing to timeseries endpoints allows __encrypted payloads__ (aes-256-cbc only yet; with a shared secret, no public key yet);
