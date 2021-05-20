@@ -9,8 +9,8 @@
 1. Other Resources
     - [Datapoint](Datapoint)
     - [Data-Types](Data-Types)
+    - [Users](Users)
     - [Units](Units) :collision:
-    - [Users](Users) :collision:
     - [UIs](UIs) :collision:
 1. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/) :link:
 1. [Application Screenshots](Application-Screenshots)
