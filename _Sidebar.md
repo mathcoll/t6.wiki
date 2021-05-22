@@ -19,4 +19,4 @@
 1. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
 1. [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)
 1. [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
-1. [Repository-structure](Repository-structure)
+1. [Repository structure](Repository-structure)
