@@ -13,7 +13,7 @@ On t6, the Sensor Fusion module is at an early stage (means beta version) and no
 Incoming values posted to _Flows_ can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The transformers are the following :
 
-| DataType        |              Example input            |              Example output                        |
+| Mode            |              Example input            |              Example output                        |
 | --------------- | ------------------------------------- | -------------------------------------------------- |
 | camelCase       | Consequatur quis veniam natus ut qui. | consequaturQuisVeniamNatusUtQui                    |
 | capitalCase     | Consequatur quis veniam natus ut qui. | Consequatur Quis Veniam Natus Ut Qui               |
