@@ -2,13 +2,13 @@
 _t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
 
 Each [Flow](Flow) can contain the _preprocessor_ attribute (optional) as an array of preprocessor(s).
-Or, by adding a Datapoint, the payload can have this _preprocessor_ attribute as well.
+Or, by adding a [Datapoint](Datapoint), the payload can have this _preprocessor_ attribute as well.
 Payload _preprocessor_ is overwritting the Flow when both are having the attribute.
 
 ## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
 Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
-On t6, the Sensor Fusion module is at an early stage (means alpha version). Please contact us for more details.
+Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
 ### Data Fusion requirements
 Data Fusion require few setting on your ressources :
@@ -20,7 +20,7 @@ Data Fusion require few setting on your ressources :
 __Note :__ When the Track is having multiple [Datapoint](Datapoint)s on the same track, a simple average is calculated prior to the Fusion.
 
 ## Transformation processors
-Incoming values posted to _Flows_ can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
+Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The transformers are the following :
 
 | Mode            |              Example input            |              Example output                        |
@@ -39,7 +39,7 @@ The transformers are the following :
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
 | aes-256-cbc     | Consequatur quis veniam natus ut qui. | _an encrypted string depending on your secret key_ |
 
-In the case of mode="aes-256-cbc", the payload must contains an extra attribute: "object_id" with the value of the [Object](Object) containing the secret.
+In the case of mode="aes-256-cbc", the payload must contains an extra attribute: "object_id" with the value of the [Object](Object) which knows the secret.
 
 E.g: 
 ```json
@@ -52,8 +52,9 @@ E.g:
 ```
 
 ## Validation processors
-Validation on preprocessor aims to validate the value POSTed and reject from any storage in case the value does not pass validation _test_.
+Validation on preprocessor aims to validate the value sent to _t6_ and/or reject from any storage in case the value does not pass validation _test_.
 Validation allows _Rule engine_ to follow up on the value.
+
 The validation are the following :
 | test          |              Example input            |              Result                                |
 | ------------- | ------------------------------------- | -------------------------------------------------- |
@@ -83,7 +84,7 @@ The convert preprocessor is a very simple unit converter for the main following 
 * volume
 * storage
 * things
-* temperature
+* temperature :collision:
 
 E.g: 
 ```json

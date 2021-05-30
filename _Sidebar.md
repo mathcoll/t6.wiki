@@ -1,4 +1,4 @@
-[Index](Home)
+[Index of t6 wiki](Home)
 1. [Installing t6](Installing-t6)
 1. 6 main Resources
     - [Object](Object)
