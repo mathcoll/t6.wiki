@@ -7,11 +7,12 @@ Payload _preprocessor_ is overwritting the Flow when both are having the attribu
 
 ## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
+Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
 On t6, the Sensor Fusion module is at an early stage (means alpha version). Please contact us for more details.
 
-### Data Fusion requirements
+### Data Fusion requirements
 Data Fusion require few setting on your ressources :
-* First, each [Flow](Flow)s needs to set their "track_id" attribute refereing to the Primary [Flow](Flow).
+* First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
 * Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
 * Finaly, by adding [Datapoint](Datapoint)s, it should populate the Buffer.
 * Once all Tracks have one or more value in the Buffer, the preprocessor will automatically compute the Fusion.
