@@ -1,3 +1,4 @@
+[Index](Home)
 1. [Installing t6](Installing-t6)
 1. 6 main Resources
     - [Object](Object)
