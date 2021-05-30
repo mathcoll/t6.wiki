@@ -5,9 +5,18 @@ Each [Flow](Flow) can contain the _preprocessor_ attribute (optional) as an arra
 Or, by adding a Datapoint, the payload can have this _preprocessor_ attribute as well.
 Payload _preprocessor_ is overwritting the Flow when both are having the attribute.
 
-## Sensor Fusion
+## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
-On t6, the Sensor Fusion module is at an early stage (means beta version) and not really advanced yet.
+On t6, the Sensor Fusion module is at an early stage (means alpha version). Please contact us for more details.
+
+### Data Fusion requirements
+Data Fusion require few setting on your ressources :
+* First, each [Flow](Flow)s needs to set their "track_id" attribute refereing to the Primary [Flow](Flow).
+* Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
+* Finaly, by adding [Datapoint](Datapoint)s, it should populate the Buffer.
+* Once all Tracks have one or more value in the Buffer, the preprocessor will automatically compute the Fusion.
+
+__Note :__ When the Track is having multiple [Datapoint](Datapoint)s on the same track, a simple average is calculated prior to the Fusion.
 
 ## Transformation processors
 Incoming values posted to _Flows_ can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
