@@ -98,7 +98,7 @@ E.g:
 ]
 ```
 
-## Convert  processors
+## Convertion processors
 The convert preprocessor is a very simple unit converter for the main following units :
 * time
 * distance
@@ -120,7 +120,7 @@ E.g:
     ]
 ```
 
-## Sanitize  processors
+## Sanitize processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
 
 _Note_: This sanitization is forced from the system according to the [Flow](Flow), but you can add it manually as well if you'd need to sanitize prior any other processor.

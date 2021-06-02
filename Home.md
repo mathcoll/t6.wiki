@@ -9,6 +9,11 @@ Datapoints on _t6_ are following the graph bellow :
 
 ## 1 Preprocessor
 Preprocessor aims to transform incoming datapoint before any other rule.
+Preprocessor is having multiple layers in the following sequence:
+* [The transormation layer](Preprocessor-Sensor-Data-Fusion#transformation-processors) and/or [validation layer](Preprocessor-Sensor-Data-Fusion#validation-processors) and/or [convertion layer](Preprocessor-Sensor-Data-Fusion#convert-processors) are consolidating the value based on combinable rules ;
+* Then, [Sanitize processors](Preprocessor-Sensor-Data-Fusion#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
+* And finally, [Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
+
 More details on [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion).
 
 ## 2 Timeseries Db
@@ -20,8 +25,9 @@ An additional Data storage is available (as beta). The setting can be set direct
 More details on [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
 
 ## 4 Rule Engine & Outputs
+The concept behind Decision Rule is simply to trigger actions based on values. Several Rules can be triggered.
 More details on [Decision Rule](Decision-Rule).
 
 ## 5 Data Analysis
+_t6_ is mostly dedicated on Data. This tools provide the User details to summarize main characteristics from [Datapoint](Datapoint)s.
 More details on [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA).
-
