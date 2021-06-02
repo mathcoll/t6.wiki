@@ -8,10 +8,12 @@ Payload _preprocessor_ is overwritting the Flow when both are having the attribu
 ## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
 Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
+Data Fusion is working after the preprocessor engine is [transforming the value](#transformation-processors). And after the Fusion, the value can optionaly be saved to the Primary [Flow](Flow) before it goes to the [Decision Rule](Decision-Rule) engine.
+
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
 ### Data Fusion requirements
-Data Fusion require few setting on your ressources :
+Data Fusion require few settings on your ressources :
 * First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
 * Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
 * Finaly, by adding [Datapoint](Datapoint)s, it should populate the Buffer.
@@ -21,6 +23,8 @@ __Note :__ When the Track is having multiple [Datapoint](Datapoint)s on the same
 
 ### Extra attributes in Data Fusion payload
 When fusion is processed during the add [Datapoint](Datapoint) Api call, the following extra node is outputed to json payload:
+
+E.g: 
 ```json
 "fusion": {
     "algorithm": "average",
