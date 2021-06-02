@@ -19,6 +19,24 @@ Data Fusion require few setting on your ressources :
 
 __Note :__ When the Track is having multiple [Datapoint](Datapoint)s on the same track, a simple average is calculated prior to the Fusion.
 
+### Extra attributes in Data Fusion payload
+When fusion is processed during the add [Datapoint](Datapoint) Api call, the following extra node is outputed to json payload:
+```json
+"fusion": {
+    "algorithm": "average",
+    "messages": [
+        "Fusion is elligible.",
+        "Fusion processed."
+    ],
+    "initialValue": 939.346,
+    "primary_flow": "ea8a2d07-3318-4eb0-a63c-7a66aa10a1c9",
+    "correction": 203.7756875
+}
+```
+In this example, we can see the `algorithm`being used in the Data Fusion as well as an Array of messages (to debug and clarify).
+Then, the initial Value is the injected value coming from the preprocessor before it enter the Fusion (so this value does incude the sanitization ; and te primary_flow correspond to the [Flow](Flow) where data are saved (provided the generic attribute `save = true`).
+The latest attributes `correction` is the difference between the initialValue and the Fused value.
+
 ## Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The transformers are the following :
@@ -44,11 +62,11 @@ In the case of mode="aes-256-cbc", the payload must contains an extra attribute:
 E.g: 
 ```json
 "preprocessor": [
-        {
-            "name": "transform",
-            "mode": "snakeCase"
-        }
-    ]
+    {
+        "name": "transform",
+        "mode": "snakeCase"
+    }
+]
 ```
 
 ## Validation processors
@@ -69,11 +87,11 @@ The validation are the following :
 E.g: 
 ```json
 "preprocessor": [
-        {
-            "name": "validate",
-            "test": "isEmail"
-        }
-    ]
+    {
+        "name": "validate",
+        "test": "isEmail"
+    }
+]
 ```
 
 ## Convert  processors
