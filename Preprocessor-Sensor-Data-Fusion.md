@@ -12,6 +12,10 @@ Data Fusion is working after the preprocessor engine is [transforming the value]
 
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
+The current Data Fusion implementation is working on the following: a timed buffer is storing the values from each tracks until TTL is expired. And TTL is customizable for each Flows/Tracks distinctively.
+When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the timee-based-fusion will be. :-)
+A TTL of 60 (seconds) should be good enougth ; but it may vary according to your measurements needs.
+
 ### Data Fusion requirements
 Data Fusion require few settings on your ressources :
 * First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).

@@ -16,7 +16,7 @@
 1. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/) :link:
 1. [Application Screenshots](Application-Screenshots)
 1. [Security policy](Security-policy)
-1. [Mqtt Topic](Mqtt-Topic)
+1. [Mqtt Topic](Mqtt-Topic) :collision:
 1. [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
 1. [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)
 1. [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
