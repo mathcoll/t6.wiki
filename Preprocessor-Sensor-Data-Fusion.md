@@ -1,9 +1,9 @@
 # _Preprocessor & Sensor-Data-Fusion_ 
 _t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
 
-Each [Flow](Flow) can contain the _preprocessor_ attribute (optional) as an array of preprocessor(s).
+Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoint](Datapoint), the payload can have this _preprocessor_ attribute as well.
-Payload _preprocessor_ is overwritting the Flow when both are having the attribute.
+Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
 ## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
@@ -13,7 +13,7 @@ Data Fusion is working after the preprocessor engine is [transforming the value]
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
 The current Data Fusion implementation is working on the following: a timed buffer is storing the values from each tracks until TTL is expired. And TTL is customizable for each Flows/Tracks distinctively.
-When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the timee-based-fusion will be. :-)
+When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
 A TTL of 60 (seconds) should be good enougth ; but it may vary according to your measurements needs.
 
 ### Data Fusion requirements
