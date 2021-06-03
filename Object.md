@@ -4,4 +4,4 @@ Objects in t6 are the virtual nodes of your physical devices. They are sending m
 ## Objects specifics attributes
 The main purpose of Objects is to store symmetric keys for both signature and cryptography.
 
-Additionally [Sources & Over The Air (OTA)](Source) are also some of the attributes for an Object. And for advanced Objects usage, the [UIs](UIs) is allowing each physical Objects to have its own User Interface and defined in _t6_ Api.
+Additionally [Sources & Over The Air (OTA)](Source#preparing-the-objects) are also some of the attributes for an Object. And for advanced Objects usage, the [UIs](UIs) is allowing each physical Objects to have its own User Interface and defined in _t6_ Api.
