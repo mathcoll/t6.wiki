@@ -36,14 +36,24 @@ E.g:
         "Fusion is elligible.",
         "Fusion processed."
     ],
+    "measurements": [
+        {
+            "id": "aea1a21a-97f0-467d-b062-180ae7154b86",
+            "count": 4
+        },
+        {
+            "id": "c25d3f9f-37eb-4d9a-a168-259af480b111",
+            "count": 6
+        }
+    ],
     "initialValue": 939.346,
     "primary_flow": "ea8a2d07-3318-4eb0-a63c-7a66aa10a1c9",
     "correction": 203.7756875
 }
 ```
-In this example, we can see the `algorithm`being used in the Data Fusion as well as an Array of messages (to debug and clarify).
-Then, the initial Value is the injected value coming from the preprocessor before it enter the Fusion (so this value does incude the sanitization ; and te primary_flow correspond to the [Flow](Flow) where data are saved (provided the generic attribute `save = true`).
-The latest attributes `correction` is the difference between the initialValue and the Fused value.
+In this example, we can see the `algorithm` being used in the Data Fusion as well as an Array of messages (to debug and clarify).
+Then, the initial Value is the injected value coming from the preprocessor before it enter the Fusion (so this value does incude the sanitization ; and the `primary_flow` correspond to the [Flow](Flow) where data are saved (provided the generic attribute `save = true`).
+The node `measurements` contains a list of Tracks with their relative number of available values. The latest attributes `correction` is the difference between the initialValue and the Fused value.
 
 ## Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
