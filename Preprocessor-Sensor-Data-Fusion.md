@@ -1,4 +1,3 @@
-# _Preprocessor & Sensor-Data-Fusion_ 
 _t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
@@ -56,6 +55,7 @@ Then, the initial Value is the injected value coming from the preprocessor befor
 The node `measurements` contains a list of Tracks with their relative number of available values. The latest attributes `correction` is the difference between the initialValue and the Fused value.
 
 __Note :__ The attribute `value` from the output payload after a Fusion is modified according to the computed Fusion value.
+
 __Note :__ The attribute `time` from the output payload after a Fusion is modified according to the computed Fusion time (a date exatcly in the middle of the buffer range).
 
 ### Fusion algorithms
