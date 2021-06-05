@@ -12,9 +12,9 @@ Data Fusion is working after the preprocessor engine is [transforming the value]
 
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
-The current Data Fusion implementation is working on the following: a timed buffer is storing the values from each tracks until TTL is expired. And TTL is customizable for each Flows/Tracks distinctively.
+The current Data Fusion implementation is working on the following: a timed buffer is storing the measurements values from each tracks until TTL it expired. And TTL is customizable for each Flows/Tracks distinctively.
 When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
-A TTL of 60 (seconds) should be good enougth ; but it may vary according to your measurements needs.
+A TTL of 60 (seconds) should be good enough ; but it may vary according to your measurements needs.
 
 ### Data Fusion requirements
 Data Fusion require few settings on your ressources :
@@ -54,6 +54,34 @@ E.g:
 In this example, we can see the `algorithm` being used in the Data Fusion as well as an Array of messages (to debug and clarify).
 Then, the initial Value is the injected value coming from the preprocessor before it enter the Fusion (so this value does incude the sanitization ; and the `primary_flow` correspond to the [Flow](Flow) where data are saved (provided the generic attribute `save = true`).
 The node `measurements` contains a list of Tracks with their relative number of available values. The latest attributes `correction` is the difference between the initialValue and the Fused value.
+
+__Note :__ The attribute `value` from the output payload after a Fusion is modified according to the computed Fusion value.
+__Note :__ The attribute `time` from the output payload after a Fusion is modified according to the computed Fusion time (a date exatcly in the middle of the buffer range).
+
+### Fusion algorithms
+Sending Datapoint with the attribute `fusion` is allowing to set the algorithm to be used in the Fusion.
+
+E.g: 
+```json
+"fusion": {
+    "algorithm": "weighted_average"
+}
+```
+
+The list of available algorithms is:
+
+| Algorithms Name            |              Payload value            |                                                         |
+| -------------------------- | ------------------------------------- | ------------------------------------------------------- |
+| average                    |                                       | This will use a uniform `1` weight on each measurements |
+| average_weighted           |                                       | This will use a custom weight from the _Flow_           |
+| mht                        |                                       |                                                         |
+| mmse                       |                                       |                                                         |
+| nn                         |                                       |                                                         |
+| nearest_neighbors          |                                       |                                                         |
+| pda                        |                                       |                                                         |
+| jpda                       |                                       |                                                         |
+
+
 
 ## Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
