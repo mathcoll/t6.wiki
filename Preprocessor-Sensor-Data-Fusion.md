@@ -1,4 +1,4 @@
-_t6_ implements a preprocessor allowing multiple types : _transformation_, _convertion_, _sanitiazation_ and _validation_.
+_t6_ implements a preprocessor allowing multiple types : _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_ and _[validation](#validation-processors)_.
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoint](Datapoint), the payload can have this _preprocessor_ attribute as well.
