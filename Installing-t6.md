@@ -15,10 +15,11 @@ _Do not use sudo/root to install t6, this is not necessary_, and so, not recomme
 ```console
 $ git clone https://github.com/mathcoll/t6.git & cd ./t6
 $ npm install
-$ rename "settings-hostname.js" according to your server _hostname_ and edit the file.
-$ rename "rules-hostname.js" according to your server _hostname_.
-$ rename "sensors-hostname.js" according to your server _hostname_.
-$ rename "db-hostname.json" according to your server _hostname_.
+Then, on the `./data/` folder : 
+rename "settings-hostname.js" according to your server _hostname_ and edit the file.
+rename "rules-hostname.js" according to your server _hostname_.
+rename "sensors-hostname.js" according to your server _hostname_.
+rename "db-hostname.json" according to your server _hostname_.
 ```
 :sparkles: On linux, to identify your hostname, you can run the following command:
 
@@ -52,6 +53,8 @@ $ sudo /etc/init.d/t6 (re)start|stop|status
 ```console
 $ sudo update-rc.d t6 defaults
 ```
+
+> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## t6 timeseries settings
 Once the setting are done, you can initialize the influxDb databases:
