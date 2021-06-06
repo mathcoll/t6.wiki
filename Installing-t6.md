@@ -29,6 +29,7 @@ $ hostname
 
 Please have a look at the options in _settings-hostname.js_, there are some secrets to be customized.
 
+> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## t6 as a startup service (Linux)
 There are probably better way and more modern service implementation. Please sahre any alternative options.
@@ -53,8 +54,6 @@ $ sudo /etc/init.d/t6 (re)start|stop|status
 ```console
 $ sudo update-rc.d t6 defaults
 ```
-
-> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## t6 timeseries settings
 Once the setting are done, you can initialize the influxDb databases:
