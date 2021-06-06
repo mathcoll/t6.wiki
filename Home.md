@@ -1,10 +1,19 @@
 <img src="https://github.com/mathcoll/t6/blob/master/bin/faviconDescription/apple-touch-icon-120x120.png" alt="t6 logo" title="t6 logo" align="left" height="96" width="96"/>
 
-## t6 - Connect real world Object to Digital Api
-t6 is an "oriented-Data" platform to connect physical Objects with time series DB.
-Datapoints on _t6_ are following the graph bellow :
+# t6 - Connect real world Object to Digital Api
+_t6_ is a "Data-first" IoT platform to connect physical Objects with time-series DB and perform Data Analysis.
 
-<img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 Main Process" />
+## 6 main Resources
+- [Object](Object)s that reprensent your physical devices.
+- [Flow](Flow)s that contains a serie of measures.
+- [Dashboard](Dashboard)s to visualize your important measures.
+- [Snippet](Snippet)s inside Dashboards to graph your data.
+- [Decision Rule](Decision-Rule)s to trigger actions based on rules.
+- [Sources & Over The Air (OTA)](Source) to control your Objects.
+
+The following image indicates how [Datapoint](Datapoint)s are going through the IoT platform.
+
+<img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 IoT platform" />
 
 
 ## 1 Preprocessor
@@ -31,3 +40,4 @@ More details on [Decision Rule](Decision-Rule).
 ## 5 Data Analysis
 _t6_ is mostly dedicated on Data. This tools provide the User details to summarize main characteristics from [Datapoint](Datapoint)s.
 More details on [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA).
+
