@@ -3,7 +3,7 @@
 # t6 - Connect real world Object to Digital Api
 _t6_ is a "Data-first" IoT platform to connect physical Objects with time-series DB and perform Data Analysis.
 
-## 6 main Resources
+## 6 main Resources
 - [Object](Object)s that reprensent your physical devices.
 - [Flow](Flow)s that contains a serie of measures.
 - [Dashboard](Dashboard)s to visualize your important measures.
@@ -11,7 +11,7 @@ _t6_ is a "Data-first" IoT platform to connect physical Objects with time-series
 - [Decision Rule](Decision-Rule)s to trigger actions based on rules.
 - [Sources & Over The Air (OTA)](Source) to control your Objects.
 
-The following image indicates how [Datapoint](Datapoint)s are going through the IoT platform.
+The following image indicates how [Datapoint](Datapoint)s are going through the IoT platform:
 
 <img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 IoT platform" />
 
