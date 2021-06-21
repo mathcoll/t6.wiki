@@ -9,12 +9,13 @@ Sensor Fusion is the process of merging multiple values together.
 Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
 Data Fusion is working after the preprocessor engine is [transforming the value](#transformation-processors). And after the Fusion, the value can optionaly be saved to the Primary [Flow](Flow) before it goes to the [Decision Rule](Decision-Rule) engine.
 
+
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
 The current Data Fusion implementation is working on the following: a timed buffer is storing the measurements values from each tracks until TTL it expired. And TTL is customizable for each Flows/Tracks distinctively.
 When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
 A TTL of 60 (seconds) should be good enough ; but it may vary according to your measurements needs.
-
+__Note :__ A Fusion is processed only when at least one measurement is available (and not expired) in the Buffer.
 
 ![t6 Data Fusion](https://user-images.githubusercontent.com/209785/122824366-d6039b80-d2e0-11eb-957c-93daa331f8b7.png)
 
