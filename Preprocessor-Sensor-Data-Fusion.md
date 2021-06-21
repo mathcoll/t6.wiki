@@ -73,10 +73,10 @@ E.g:
 
 The list of available algorithms is:
 
-| Algorithms Name            |              Payload value            |                                                         |
+| Algorithms Name            |     Expected [Data-Types](Data-Type)  |                                                         |
 | -------------------------- | ------------------------------------- | ------------------------------------------------------- |
-| average                    |                                       | This will use a uniform `1` weight on each measurements |
-| average_weighted           |                                       | This will use a custom weight from the _Flow_           |
+| average                    | Float                                 | This will use a uniform `1` weight on each measurements |
+| average_weighted           | Float                                 | This will use a custom weight from the _Flow_           |
 | mht                        |                                       |                                                         |
 | mmse                       |                                       |                                                         |
 | nn                         |                                       |                                                         |
