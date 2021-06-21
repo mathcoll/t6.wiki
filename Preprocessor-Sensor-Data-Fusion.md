@@ -15,6 +15,9 @@ The current Data Fusion implementation is working on the following: a timed buff
 When a Datapoint is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
 A TTL of 60 (seconds) should be good enough ; but it may vary according to your measurements needs.
 
+
+![t6 Data Fusion](https://user-images.githubusercontent.com/209785/122824366-d6039b80-d2e0-11eb-957c-93daa331f8b7.png)
+
 ### Data Fusion requirements
 Data Fusion require few settings on your ressources :
 * First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
