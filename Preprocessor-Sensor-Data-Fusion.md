@@ -73,7 +73,7 @@ E.g:
 
 The list of available algorithms is:
 
-| Algorithms Name            |     Expected [Data-Types](Data-Type)  |                                                         |
+| Algorithms Name            |     Expected [Data-Type](Data-Types)  |                                                         |
 | -------------------------- | ------------------------------------- | ------------------------------------------------------- |
 | average                    | Float                                 | This will use a uniform `1` weight on each measurements |
 | average_weighted           | Float                                 | This will use a custom weight from the _Flow_           |
