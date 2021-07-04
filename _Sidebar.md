@@ -8,7 +8,7 @@
     - [Decision Rule](Decision-Rule)
     - [Sources & Over The Air (OTA)](Source)
 1. Other Resources
-    - [Datapoint](Datapoint)
+    - [Datapoints](Datapoints)
     - [Data-Types](Data-Types)
     - [Users](Users)
     - [Units](Units) :collision:

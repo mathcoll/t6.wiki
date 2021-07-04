@@ -11,7 +11,7 @@ _t6_ is a "Data-first" IoT platform to connect physical Objects with time-series
 - [Decision Rule](Decision-Rule)s to trigger actions based on rules.
 - [Sources & Over The Air (OTA)](Source) to control your Objects.
 
-The following image indicates how [Datapoint](Datapoint)s are going through the IoT platform:
+The following image indicates how [Datapoints](Datapoints)s are going through the IoT platform:
 
 <img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 IoT platform" />
 
@@ -38,6 +38,6 @@ The concept behind Decision Rule is simply to trigger actions based on values. S
 More details on [Decision Rule](Decision-Rule).
 
 ## 5 Data Analysis
-_t6_ is mostly dedicated on Data. This tools provide the User details to summarize main characteristics from [Datapoint](Datapoint)s.
+_t6_ is mostly dedicated on Data. This tools provide the User details to summarize main characteristics from [Datapoints](Datapoints)s.
 More details on [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA).
 

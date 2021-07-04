@@ -1,7 +1,7 @@
 _t6_ implements a preprocessor allowing multiple types : _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_ and _[validation](#validation-processors)_.
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
-Or, by adding a [Datapoint](Datapoint), the payload can have this _preprocessor_ attribute as well.
+Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
 ## Sensor Data Fusion
@@ -12,7 +12,7 @@ Data Fusion is working after the preprocessor engine is [transforming the value]
 Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
 
 The current Data Fusion implementation is working on the following: a timed buffer is storing the measurements values from each tracks until TTL it expired. And TTL is customizable for each Flows/Tracks distinctively.
-When a [Datapoint](Datapoint) is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
+When a [Datapoints](Datapoints) is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
 A TTL of 60 (seconds) should be good enough ; but it may vary according to your measurements needs.
 
 __Note :__ A Fusion is processed only when at least one measurement is available (and not expired) in the Buffer.
@@ -23,13 +23,13 @@ __Note :__ A Fusion is processed only when at least one measurement is available
 Data Fusion require few settings on your ressources :
 * First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
 * Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
-* Finaly, by adding [Datapoint](Datapoint)s, it should populate the Buffer.
+* Finaly, by adding [Datapoints](Datapoints)s, it should populate the Buffer.
 * Once all Tracks have one or more value in the Buffer, the preprocessor will automatically compute the Fusion.
 
-__Note :__ When the Track is having multiple [Datapoint](Datapoint)s on the same track, a simple average is calculated prior to the Fusion.
+__Note :__ When the Track is having multiple [Datapoints](Datapoints)s on the same track, a simple average is calculated prior to the Fusion.
 
 ### Extra attributes in Data Fusion payload
-When fusion is processed during the add [Datapoint](Datapoint) Api call, the following extra node is outputed to json payload:
+When fusion is processed during the add [Datapoints](Datapoints) Api call, the following extra node is outputed to json payload:
 
 E.g: 
 ```json

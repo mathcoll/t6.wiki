@@ -1,8 +1,8 @@
 ## Various level of security
 * __JWT and signed token__ (Token lifetime can be setup in configuration file, but suggested to be short);
-* POSTing your [Datapoint](Datapoint)s timeseries allows __signed payloads__ (with a shared secret) to check and verify sender;
-* POSTing your [Datapoint](Datapoint)s timeseries allows __encrypted payloads__ (aes-256-cbc only yet; with a shared secret, no public key yet);
-* POSTing your [Datapoint](Datapoint)s timeseries allows both __signed + encrypted payloads__;
+* POSTing your [Datapoints](Datapoints)s timeseries allows __signed payloads__ (with a shared secret) to check and verify sender;
+* POSTing your [Datapoints](Datapoints)s timeseries allows __encrypted payloads__ (aes-256-cbc only yet; with a shared secret, no public key yet);
+* POSTing your [Datapoints](Datapoints)s timeseries allows both __signed + encrypted payloads__;
 * Optionally, __signature and/or encryption can be required__ from a [Flow](Flow);
 * Using [aes-256-cbc Preprocessor](Preprocessor-Sensor-Data-Fusion#transformation-processors) will allows to store encrypted data in timeseries; but prevent you from [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA) as _t6_ wouldn't be able to read your data :-)
 * Rule based events can send data to __Mqtt using encryption__;
@@ -12,5 +12,5 @@
 
 ## Data hosting
 t6 on Saas is hosting data in Europe. And 2 alternatives are available to bypass this behaviour :
-* POSTing your [Datapoint](Datapoint)s using `save: false` in the payload AND customizing the [InfluxData Cloud Storage](InfluxData-Cloud-Storage) so that you can have a different data location external to _t6_
+* POSTing your [Datapoints](Datapoints)s using `save: false` in the payload AND customizing the [InfluxData Cloud Storage](InfluxData-Cloud-Storage) so that you can have a different data location external to _t6_
 * Installing your own _t6_ wherever you wants using this Github repository
