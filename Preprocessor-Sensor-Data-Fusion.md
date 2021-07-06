@@ -23,10 +23,10 @@ __Note :__ A Fusion is processed only when at least one measurement is available
 Data Fusion require few settings on your ressources :
 * First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
 * Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
-* Finaly, by adding [Datapoints](Datapoints)s, it should populate the Buffer.
+* Finaly, by adding [Datapoints](Datapoints), it should populate the Buffer.
 * Once all Tracks have one or more value in the Buffer, the preprocessor will automatically compute the Fusion.
 
-__Note :__ When the Track is having multiple [Datapoints](Datapoints)s on the same track, a simple average is calculated prior to the Fusion.
+__Note :__ When the Track is having multiple [Datapoints](Datapoints) on the same track, a simple average is calculated prior to the Fusion.
 
 ### Extra attributes in Data Fusion payload
 When fusion is processed during the add [Datapoints](Datapoints) Api call, the following extra node is outputed to json payload:
