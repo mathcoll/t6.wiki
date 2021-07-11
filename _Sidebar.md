@@ -13,7 +13,7 @@
     - [Users](Users)
     - [Units](Units) :collision:
     - [UIs](UIs) :collision:
-1. [Technical Api Documentation](https://api.internetcollaboratif.info/docs/) :link:
+1. [Technical Api Documentation](https://doc.internetcollaboratif.info) :link:
 1. [Application Screenshots](Application-Screenshots)
 1. [Security policy](Security-policy)
 1. [Mqtt Topic](Mqtt-Topic) :collision:

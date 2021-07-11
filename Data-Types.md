@@ -36,4 +36,4 @@ Each of them is having two attributes: _type_ and _classification_ which must ma
 ```
 
 A specific Api is provided to list those datatypes dynamically including their attributes (including `id` referring to identifier to be used when creating/editing resources from the Api) :
-[General - Get DataTypes](https://api.internetcollaboratif.info/docs/#api-General-Get_DataType%28s%29)
+[General - Get DataTypes](https://doc.internetcollaboratif.info#api-General-Get_DataType%28s%29)
