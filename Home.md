@@ -17,7 +17,7 @@ The following image indicates how [Datapoints](Datapoints) are going through the
 
 
 ## 1 Preprocessor
-Preprocessor aims to transform incoming datapoint before any other rule.
+Preprocessor aims to transform incoming [Datapoints](Datapoints) before any other rules.
 Preprocessor is having multiple layers in the following sequence:
 * [The transormation layer](Preprocessor-Sensor-Data-Fusion#transformation-processors) and/or [validation layer](Preprocessor-Sensor-Data-Fusion#validation-processors) and/or [convertion layer](Preprocessor-Sensor-Data-Fusion#convert-processors) are consolidating the value based on combinable rules ;
 * Then, [Sanitize processors](Preprocessor-Sensor-Data-Fusion#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
@@ -27,14 +27,15 @@ More details on [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fus
 
 ## 2 Timeseries Db
 This timeserie is the main storage of each Datapoints coming inito _t6_.
-Every series in Database is having its own [Data-Types](Data-Types) according to the measurements you needs.
+Every series in Database is having its own [Data-Types](Data-Types) according to the measurements you needs. And Data storage remain an option on _t6_ in case you are mainly expecting to trigger actions from rules, you just need to explicitly tell _t6_ to `save: false` on the Payload.
 
 ## (3) Optional InfluxData Cloud
-An additional Data storage is available (as beta). The setting can be set directly on the [Flow](Flow) or from the Payload when adding new Datapoint.
+An additional Data storage is available (as beta) and allows to store your measurements onto a secondary tsDb. The setting can be set directly on the [Flow](Flow) or from the Payload when adding new Datapoint.
+Beta here means it has only been tested on the InfluxData Cloud storage.
 More details on [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
 
 ## 4 Rule Engine & Outputs
-The concept behind Decision Rule is simply to trigger actions based on values. Several Rules can be triggered.
+The concept behind Decision Rule is simply to trigger actions based on values measured. Several Rules can be triggered from a single measurement - using an ordered sequence.
 More details on [Decision Rule](Decision-Rule).
 
 ## 5 Data Analysis
