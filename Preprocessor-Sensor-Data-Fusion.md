@@ -107,7 +107,7 @@ The transformers are the following :
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
 | aes-256-cbc     | Consequatur quis veniam natus ut qui. | _an encrypted string depending on your secret key_ |
 
-In the case of mode="aes-256-cbc", the payload must contains an extra attribute: "object_id" with the value of the [Object](Object) which knows the secret.
+In the case of mode="aes-256-cbc", the payload must contains an extra attribute: `object_id` with the value of the [Object](Object) which knows the secret.
 
 E.g: 
 ```json
@@ -121,7 +121,7 @@ E.g:
 
 ## Validation processors
 Validation on preprocessor aims to validate the value sent to _t6_ and/or reject from any storage in case the value does not pass validation _test_.
-Validation allows _Rule engine_ to follow up on the value.
+Validation allows [Decision Rule](Decision-Rule) to follow up on the value.
 
 The validation are the following :
 | test          |              Example input            |              Result                                |
@@ -132,7 +132,7 @@ The validation are the following :
 | isBase58      | aBCDE23=                              | Will be rejected                                   |
 | isBase64      | aBCDE23==                             | Will be rejected                                   |
 | isBIC         | ABC-FR23GHI                           | Will be rejected                                   |
-| isBoolean     | Truez                                 | Will be rejected                                   |
+| isBoolean     | Truezz                                | Will be rejected                                   |
 
 E.g: 
 ```json
@@ -145,7 +145,7 @@ E.g:
 ```
 
 ## Convertion processors
-The convert preprocessor is a very simple unit converter for the main following units :
+The convert preprocessor is a very simple unit converter for the main following units:
 * time
 * distance
 * mass
@@ -181,7 +181,7 @@ E.g:
     ]
 ```
 
-An additional attribute can be added when Adding a Datapoint to _t6_ and containing the uuiv-v4 of the corresponding DataType. In this case the (automatically added) Sanitization will use the specified [Datatype](Data-Types).
+An additional attribute can be added when Adding a Datapoint to _t6_ and containing the uuiv-v4 of the corresponding [Datatype](Data-Types). In this case the (automatically added) Sanitization will use the specified [Datatype](Data-Types).
 
 E.g: 
 ```json
