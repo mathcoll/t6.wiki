@@ -181,11 +181,7 @@ E.g:
     ]
 ```
 
-<<<<<<< HEAD
 An additional attribute can be added when Adding a [Datapoint](Datapoints) to _t6_ and containing the uuiv-v4 of the corresponding [Datatype](Data-Types). In this case the (automatically added) Sanitization will use the specified [Datatype](Data-Types).
-=======
-An additional attribute can be added when Adding a Datapoint to _t6_ and containing the uuiv-v4 of the corresponding [Datatype](Data-Types). In this case the (automatically added) Sanitization will use the specified [Datatype](Data-Types).
->>>>>>> refs/remotes/origin/master
 
 E.g: 
 ```json
