@@ -5,11 +5,11 @@ _t6_ is a "Data-first" IoT platform to connect physical Objects with time-series
 
 ## 6 main Resources
 - [Object](Object)s that reprensent your physical devices.
-- [Flow](Flow)s that contains a serie of measures.
+- [Flow](Flow)s that contains a serie of measures and customize signature + encryption.
 - [Dashboard](Dashboard)s to visualize your important measures.
-- [Snippet](Snippet)s inside Dashboards to graph your data.
+- [Snippet](Snippet)s inside Dashboards to visualize and graph your data measures.
 - [Decision Rule](Decision-Rule)s to trigger actions based on rules.
-- [Sources & Over The Air (OTA)](Source) to control your Objects.
+- [Sources & Over The Air (OTA)](Source) to control your physical Objects.
 
 The following image indicates how [Datapoints](Datapoints) are going through the IoT platform:
 
