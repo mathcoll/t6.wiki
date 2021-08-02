@@ -1,4 +1,4 @@
-_t6_ implements a preprocessor allowing multiple types : _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_ and _[validation](#validation-processors)_.
+_t6_ implements a preprocessor allowing multiple types : _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
@@ -187,3 +187,6 @@ E.g:
 ```json
 "data_type": "e7dbdc23-5fa8-4083-b3ec-bb99c08a2a35",
 ```
+
+## Automatic identification and data capture (AIDC)
+AIDC preprocessor is _beta_ and expect to deals with images preprocessing.
