@@ -10,6 +10,9 @@
 * User __passwords recovery__ process is secured, but still can be improved when the User set it's own password and Post data;
 * t6 is using multiple private certificates to run __DKIM on email sending__,  Firebase __FCM certificate__;
 
+## Session duration
+Sessions on _t6_ is using JWT short life Bearer tokens. Session last 5 minutes before token expires itself. Additionally, during authentication process a _refreshToken_ is provided by _t6_ (this token last 24hours) giving the ability to refresh the token.
+
 ## Data hosting
 t6 on Saas is hosting data in Europe. And 2 alternatives are available to bypass this behaviour :
 * POSTing your [Datapoints](Datapoints) using `save: false` in the payload AND customizing the [InfluxData Cloud Storage](InfluxData-Cloud-Storage) so that you can have a different data location external to _t6_
