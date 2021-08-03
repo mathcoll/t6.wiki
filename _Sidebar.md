@@ -15,7 +15,7 @@
     - [Mqtt Topic](Mqtt-Topic) :collision:
 1. Referentials
     - [Data-Types](Data-Types)
-    - [Units](Units) :collision:
+    - [Units](Units)
 1. [Technical Api Documentation](https://doc.internetcollaboratif.info) :link:
 1. TWA [Application Screenshots](Application-Screenshots)
 1. t6 [Security policy](Security-policy)
