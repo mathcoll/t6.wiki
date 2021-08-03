@@ -20,6 +20,7 @@ The following image indicates how [Datapoints](Datapoints) are going through the
 Preprocessor aims to transform incoming [Datapoints](Datapoints) before any other rules.
 Preprocessor is having multiple layers in the following sequence:
 * [The transormation layer](Preprocessor-Sensor-Data-Fusion#transformation-processors) and/or [validation layer](Preprocessor-Sensor-Data-Fusion#validation-processors) and/or [convertion layer](Preprocessor-Sensor-Data-Fusion#convert-processors) are consolidating the value based on combinable rules ;
+* This transformation layer is capable of [Automatic identification and data capture (AIDC)](Preprocessor-Sensor-Data-Fusion#automatic-identification-and-data-capture-AIDC) to detect faces and recognize expressions over images. (beta)
 * Then, [Sanitize processors](Preprocessor-Sensor-Data-Fusion#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
 * And finally, [Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
 
