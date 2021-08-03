@@ -190,3 +190,14 @@ E.g:
 
 ## Automatic identification and data capture (AIDC)
 AIDC preprocessor is _beta_ and expect to deals with images preprocessing.
+
+
+E.g: 
+```json
+"preprocessor": [
+        {
+            "name": "aidc",
+            "mode": "faceExpressionRecognition",
+        }
+    ]
+```

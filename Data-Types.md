@@ -1,4 +1,4 @@
-t6 implement a list of 8 datatypes. Each of them is storing Datapoint value to a specific Field (and cannot be moved later).
+t6 implement a list of 9 datatypes. Each of them is storing [Datapoints](Datapoints) value to a specific Field (and cannot be moved later).
 | DataType        | Field in Db  | Example                 |
 | ------------- | -------------- | ----------------------- |
 | Boolean       | valueBoolean   | true                    |
@@ -10,27 +10,27 @@ t6 implement a list of 8 datatypes. Each of them is storing Datapoint value to a
 | String        | valueString    | Hello World             |
 | Time          | valueTime      | 10:59am                 |
 
-Each of them is having two attributes: _type_ and _classification_ which must match the following diagram:
+Each _Datatype_ is having two attributes: _type_ and _classification_ which must match the following diagram:
 
 
 ```
-               ________________t6 Data Types_________________              
+              ┌──────────────── t6 Data Types ───────────────┐             
               |                       |                      |             
               |                       |                      |             
-              v                       v                      v             
+              ▼                       ▼                      ▼             
         +-------------+        +-------------+        +-------------+      
         |  Numerical  |        |   Object    |        | Categorical |      
         +-------------+        +-------------+        +-------------+      
                   /\                  |                  /\                
                  /  \                 |                 /  \               
-                v    v                |                v    v              
+                ▼    ▼                |                ▼    ▼              
   +-------------+    +-------------+  |  +-------------+    +-------------+
   |   Discrete  |    |  Continuous |  |  |   Ordinal   |    |   Nominal   |
   +-------------+    +-------------+  |  +-------------+    +-------------+
                             |         |         |                  |       
-                            v         v         v                  v       
-                         Integer    Json      String            Boolean    
-                         Time       Geo                                    
+                            ▼         ▼         ▼                  ▼       
+                         Integer    Geo       Image              Boolean   
+                         Time       Json      String                       
                          Date                                              
                          Float                                             
 ```
