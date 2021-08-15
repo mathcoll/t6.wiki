@@ -1,32 +1,35 @@
-_t6_ implements a preprocessor allowing multiple types : _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
+_t6_ Data Integration is a process done in multiple steps.
+![t6 Data integration process](https://user-images.githubusercontent.com/209785/129479968-e03bdc05-a9c4-4015-898a-f0fa29945be5.png)
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
+During phase _4_, preprocessor can do several modification and control on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
+
 ## Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
-Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
+Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "Fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
 Data Fusion is working after the preprocessor engine is [transforming the value](#transformation-processors). And after the Fusion, the value can optionaly be saved to the Primary [Flow](Flow) before it goes to the [Decision Rule](Decision-Rule) engine.
 
-Data Fusion preprocessor is at an early stage (means alpha version). Please contact us for more details.
+Data Fusion preprocessor is at an early stage (means beta version). Please contact us for more details.
 
 The current Data Fusion implementation is working on the following: a timed buffer is storing the measurements values from each tracks until TTL it expired. And TTL is customizable for each Flows/Tracks distinctively.
-When a [Datapoints](Datapoints) is sent to _t6_, the Data Fusion compute the fusion from all values in the buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
+When a [Datapoints](Datapoints) is sent to _t6_, the Data Fusion compute the fusion from all values in buffer. Smaller the Buffer is, accurate the time-based-fusion will be. :-)
 A TTL of 60 (seconds) should be good enough ; but it may vary according to your measurements needs.
 
-__Note :__ A Fusion is processed only when at least one measurement is available (and not expired) in the Buffer.
+__Note :__ A Fusion is processed only when at least one measurement is available (and not expired) in Buffer.
 
-![t6 Data Fusion](https://user-images.githubusercontent.com/209785/122824366-d6039b80-d2e0-11eb-957c-93daa331f8b7.png)
+![t6 Data Fusion](https://user-images.githubusercontent.com/209785/129477725-4cb200d0-b8ff-4c4d-8421-b9b783dca9de.png)
 
 ### Data Fusion requirements
 Data Fusion require few settings on your ressources :
-* First, each [Flow](Flow)s needs to set their "track_id" attribute refering to the Primary [Flow](Flow).
-* Then, each [Flow](Flow)s needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration.
-* Finaly, by adding [Datapoints](Datapoints), it should populate the Buffer.
-* Once all Tracks have one or more value in the Buffer, the preprocessor will automatically compute the Fusion.
+* First, each [Flow](Flow) needs to set their "track_id" attribute refering to their Primary [Flow](Flow).
+* Then, each [Flow](Flow) needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration - default buffer duration: 1 hour.
+* Finaly, by adding [Datapoints](Datapoints), Buffer is populated.
+* Once all Tracks have one or more value in Buffer, preprocessor will automatically compute Data-Fusion.
 
-__Note :__ When the Track is having multiple [Datapoints](Datapoints) on the same track, a simple average is calculated prior to the Fusion.
+__Note :__ When the Track is having multiple [Datapoints](Datapoints) on Buffer, a simple average is calculated prior to the Fusion.
 
 ### Extra attributes in Data Fusion payload
 When fusion is processed during the add [Datapoints](Datapoints) Api call, the following extra node is outputed to json payload:
@@ -76,7 +79,7 @@ The list of available algorithms is:
 
 | Algorithms Name            |     Expected [Data-Type](Data-Types)  |                                                         |
 | -------------------------- | ------------------------------------- | ------------------------------------------------------- |
-| average                    | Float                                 | This will use a uniform `1` weight on each measurements |
+| average                    | Float                                 | This will use a uniform `1` weight on each measure      |
 | average_weighted           | Float                                 | This will use a custom weight from the _Flow_           |
 | mht                        |                                       |                                                         |
 | mmse                       |                                       |                                                         |
@@ -89,7 +92,7 @@ The list of available algorithms is:
 
 ## Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
-The transformers are the following :
+The available transformers are the following:
 
 | Mode            |              Example input            |              Example output                        |
 | --------------- | ------------------------------------- | -------------------------------------------------- |
@@ -169,7 +172,7 @@ E.g:
 ## Sanitize processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
 
-_Note_: This sanitization is forced from the system according to the [Flow](Flow), but you can add it manually as well if you'd need to sanitize prior any other processor.
+_Note_: This sanitization is forced from _t6_ according to the [Flow](Flow), but it can also be added manually if you'd manually need to sanitize prior any other processor.
 
 E.g: 
 ```json
@@ -189,7 +192,7 @@ E.g:
 ```
 
 ## Automatic identification and data capture (AIDC)
-AIDC preprocessor is _beta_ and expect to deals with images preprocessing.
+AIDC preprocessor is _beta_ and expect to deals with images preprocessing to identify objects, faces and facial expressions.
 
 
 E.g: 

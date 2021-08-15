@@ -21,5 +21,5 @@
 1. t6 [Security policy](Security-policy)
 1. Advanced t6 concepts
     - [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
-    - [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)
+    - [Preprocessor & Sensor Data Fusion](Preprocessor-In-Data-Acquisition)
     - [InfluxData Cloud Storage](InfluxData-Cloud-Storage)

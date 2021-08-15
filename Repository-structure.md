@@ -30,7 +30,7 @@ The following files are also provided by t6:
 | /t6events.js           | GA4 connexion and internal log events from the server                       |
 | /t6mailer.js           | The library to handle emailiug                                              |
 | /t6mqtt.js             | Messaging queue to Mqtt                                                     |
-| /t6imagesprocessing.js | [Image Preprocessor and Face detection](Preprocessor-Sensor-Data-Fusion#automatic-identification-and-data-capture-AIDC)    |
+| /t6imagesprocessing.js | [Image Preprocessor and Face detection](Preprocessor-In-Data-Acquisition#automatic-identification-and-data-capture-AIDC)    |
 | /t6notifications.js    | WebPush and FCM notifications                                               |
 | /t6otahistory.js       | [Over The Air (OTA)](Source) library                                        |
-| /t6preprocessor.js     | [Preprocessor & Sensor Data Fusion](Preprocessor-Sensor-Data-Fusion)        |
+| /t6preprocessor.js     | [Preprocessor & Sensor Data Fusion](Preprocessor-In-Data-Acquisition)        |
