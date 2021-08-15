@@ -5,7 +5,7 @@ Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an arra
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
-During phase _4_, preprocessor can do several modification and control on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitize-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
+During phase _4_, preprocessor can do several modification and control on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
 ## Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
