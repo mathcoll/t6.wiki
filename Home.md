@@ -19,12 +19,12 @@ The following image indicates how [Datapoints](Datapoints) are going through the
 ## 1 Preprocessor
 Preprocessor aims to transform incoming [Datapoints](Datapoints) before any other rules.
 Preprocessor is having multiple layers in the following sequence:
-* [The transormation layer](Preprocessor-In-Data-Acquisition#transformation-processors) and/or [validation layer](Preprocessor-In-Data-Acquisition#validation-processors) and/or [convertion layer](Preprocessor-In-Data-Acquisition#convert-processors) are consolidating the value based on combinable rules ;
-* This transformation layer is capable of [Automatic identification and data capture (AIDC)](Preprocessor-In-Data-Acquisition#automatic-identification-and-data-capture-AIDC) to detect faces and recognize expressions over images. (beta)
-* Then, [Sanitize processors](Preprocessor-In-Data-Acquisition#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
-* And finally, [Sensor Data Fusion](Preprocessor-In-Data-Acquisition#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
+* [The transormation layer](Data-Acquisition#transformation-processors) and/or [validation layer](Data-Acquisition#validation-processors) and/or [convertion layer](Data-Acquisition#convert-processors) are consolidating the value based on combinable rules ;
+* This transformation layer is capable of [Automatic identification and data capture (AIDC)](Data-Acquisition#automatic-identification-and-data-capture-AIDC) to detect faces and recognize expressions over images. (beta)
+* Then, [Sanitize processors](Data-Acquisition#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
+* And finally, [Sensor Data Fusion](Data-Acquisition#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
 
-More details on [Preprocessor & Sensor Data Fusion](Preprocessor-In-Data-Acquisition).
+More details on [Preprocessor & Sensor Data Fusion](Data-Acquisition).
 
 ## 2 Timeseries Db
 This timeserie is the main storage of each Datapoints coming inito _t6_.
