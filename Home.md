@@ -21,7 +21,7 @@ Preprocessor aims to transform incoming [Datapoints](Datapoints) before any othe
 Preprocessor is having multiple layers in the following sequence:
 * [The transormation layer](Data-Acquisition#transformation-processors) and/or [validation layer](Data-Acquisition#validation-processors) and/or [convertion layer](Data-Acquisition#convert-processors) are consolidating the value based on combinable rules ;
 * This transformation layer is capable of [Automatic identification and data capture (AIDC)](Data-Acquisition#automatic-identification-and-data-capture-AIDC) to detect faces and recognize expressions over images. (beta)
-* Then, [Sanitize processors](Data-Acquisition#sanitize--processors) is making sure value is having the correct [Data-Types](Data-Types) ;
+* Then, [Sanitize processors](Data-Acquisition#sanitization-processors) is making sure value is having the correct [Data-Types](Data-Types) ;
 * And finally, [Sensor Data Fusion](Data-Acquisition#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
 
 More details on [Preprocessor & Sensor Data Fusion](Data-Acquisition).
