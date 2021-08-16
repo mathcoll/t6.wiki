@@ -1,4 +1,4 @@
-_t6_ Data Integration is a process done in 8 distinct phases - and the nieth phase refers to the data analysis itself.
+_t6_ Data Integration is a process done in 8 distinct phases - and the nineth phase refers to the data analysis itself.
 ![t6 Data integration process](https://user-images.githubusercontent.com/209785/129479968-e03bdc05-a9c4-4015-898a-f0fa29945be5.png)
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
@@ -25,7 +25,7 @@ The available transformers are the following:
 | sentenceCase    | Consequatur quis veniam natus ut qui. | Consequatur quis veniam natus ut qui               |
 | snakeCase       | Consequatur quis veniam natus ut qui. | consequatur_quis_veniam_natus_ut_qui               |
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
-| aes-256-cbc     | Consequatur quis veniam natus ut qui. | _an encrypted string depending on your secret key_ |
+| aes-256-cbc     | Consequatur quis veniam natus ut qui. | e.g.: `f5596c8aa3bfaf03882554760518e4b7:f30aaa6f09630e0f2054e175d2a4579eb22866435a58c7e71943a2df3e56a18d88ba6a49994d99469810ba0a495d1643`. The string before _:_ refers to vector iv |
 
 In the case of mode="aes-256-cbc", the payload must contains an extra attribute: `object_id` with the value of the [Object](Object) which knows the secret.
 
