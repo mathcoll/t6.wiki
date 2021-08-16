@@ -16,7 +16,7 @@ The following image indicates how [Datapoints](Datapoints) are going through the
 <img src="https://github.com/mathcoll/t6/blob/master/public/img/m/t6.png" alt="t6 Main Process" title="t6 IoT platform" />
 
 
-## 1 Preprocessor
+## 1 Preprocessor during Data-Acquisition
 Preprocessor aims to transform incoming [Datapoints](Datapoints) before any other rules.
 Preprocessor is having multiple layers in the following sequence:
 * [The transormation layer](Data-Acquisition#transformation-processors) and/or [validation layer](Data-Acquisition#validation-processors) and/or [convertion layer](Data-Acquisition#convert-processors) are consolidating the value based on combinable rules ;
@@ -24,7 +24,7 @@ Preprocessor is having multiple layers in the following sequence:
 * Then, [Sanitize processors](Data-Acquisition#sanitization-processors) is making sure value is having the correct [Data-Types](Data-Types) ;
 * And finally, [Sensor Data Fusion](Data-Acquisition#sensor-data-fusion) is combining multiple tracks into one Primary [Flow](Flow) using algorithms ;
 
-More details on [Preprocessor & Sensor Data Fusion](Data-Acquisition).
+More details on [Data-Acquisition, Preprocessor and Sensor Data Fusion](Data-Acquisition).
 
 ## 2 Timeseries Db
 This timeserie is the main storage of each Datapoints coming inito _t6_.

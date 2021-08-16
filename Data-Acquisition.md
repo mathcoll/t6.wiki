@@ -1,13 +1,13 @@
-_t6_ Data Integration is a process done in multiple steps.
+_t6_ Data Integration is a process done in 8 distinct phases - and the nieth phase refers to the data analysis itself.
 ![t6 Data integration process](https://user-images.githubusercontent.com/209785/129479968-e03bdc05-a9c4-4015-898a-f0fa29945be5.png)
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
-During phase _4_, preprocessor can do several modification and control on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
+During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
-## Transformation processors
+## Phase 4 : Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The available transformers are the following:
 
@@ -39,7 +39,7 @@ E.g:
 ]
 ```
 
-## Convertion processors
+## Phase 4 : Convertion processors
 The convert preprocessor is a very simple unit converter for the main following units:
 * time
 * distance
@@ -61,7 +61,7 @@ E.g:
     ]
 ```
 
-## Sanitization processors
+## Phase 4 : Sanitization processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
 
 _Note_: This sanitization is forced from _t6_ according to the [Flow](Flow), but it can also be added manually if you'd manually need to sanitize prior any other processor.
@@ -84,7 +84,7 @@ E.g:
 ```
 
 
-## Validation processors
+## Phase 4 : Validation processors
 Validation on preprocessor aims to validate the value sent to _t6_ and/or reject from any storage in case the value does not pass validation _test_.
 Validation allows [Decision Rule](Decision-Rule) to follow up on the value.
 
@@ -109,7 +109,7 @@ E.g:
 ]
 ```
 
-## Automatic identification and data capture (AIDC)
+## Phase 4 : Automatic Identification and Data Capture (AIDC)
 AIDC preprocessor is _beta_ and expect to deals with images preprocessing to identify objects, faces and facial expressions.
 
 
@@ -123,7 +123,7 @@ E.g:
     ]
 ```
 
-## Sensor Data Fusion
+## Phase 5 : Sensor Data Fusion
 Sensor Fusion is the process of merging multiple values together.
 Data Fusion on _t6_ allows to combine multiple measures from several [Flow](Flow)s (Tracks) onto another [Flow](Flow) (Primary). This "Fusion" will be made according to an algorithm defined directly on the Primary [Flow](Flow).
 Data Fusion is working after the preprocessor engine is [transforming the value](#transformation-processors). And after the Fusion, the value can optionaly be saved to the Primary [Flow](Flow) before it goes to the [Decision Rule](Decision-Rule) engine.
