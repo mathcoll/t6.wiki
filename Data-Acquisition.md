@@ -88,15 +88,21 @@ Validation on preprocessor aims to validate the value sent to _t6_ and/or reject
 Validation allows [Decision Rule](Decision-Rule) to follow up on the value.
 
 The validation are the following :
-| test          |              Example input            |              Result                                |
-| ------------- | ------------------------------------- | -------------------------------------------------- |
-| isEmail       | rejectedEmail@______domain.com        | Will be rejected due to invalid domain name        |
-| isAscii       | Rejected char 😀                      | Will be rejected due to invalid character          |
-| isBase32      | aBCDE23=                              | Will be rejected                                   |
-| isBase58      | aBCDE23=                              | Will be rejected                                   |
-| isBase64      | aBCDE23==                             | Will be rejected                                   |
-| isBIC         | ABC-FR23GHI                           | Will be rejected                                   |
-| isBoolean     | Truezz                                | Will be rejected                                   |
+| Test          |              Example input            |              Result                 |
+| ------------- | ------------------------------------- | ----------------------------------- |
+| isEmail       | rejectedEmail@______domain.com        | ❌ due to invalid domain name        |
+| isEmail       | AcCePtEdEmail@domain.com              | ✅                                   |
+| isAscii       | Rejected char 😀                       | ❌ due to invalid character          |
+| isBase32      | aBCDE23=                              | ❌                                   |
+| isBase32      | 89gq6t9k68==                          | ✅                                   |
+| isBase58      | aBCDE23=                              | ❌                                   |
+| isBase58      | a4E9kYnK==                            | ✅                                   |
+| isBase64      | aBCDE23==                             | ❌                                   |
+| isBase64      | QmFzZTY0==                            | ✅                                   |
+| isBIC         | ABC-FR23GHI                           | ❌                                   |
+| isBIC         | ABCFRPP                               | ✅                                   |
+| isBoolean     | Truezz                                | ❌                                   |
+| isBoolean     | True                                  | ✅                                   |
 
 E.g: 
 ```json
