@@ -25,7 +25,7 @@ The available transformers are the following:
 | sentenceCase    | Consequatur quis veniam natus ut qui. | Consequatur quis veniam natus ut qui               |
 | snakeCase       | Consequatur quis veniam natus ut qui. | consequatur_quis_veniam_natus_ut_qui               |
 | upperCase       | Consequatur quis veniam natus ut qui. | CONSEQUATUR QUIS VENIAM NATUS UT QUI.              |
-| aes-256-cbc     | Consequatur quis veniam natus ut qui. | e.g.: `f5596c8aa3bfaf03882554760518e4b7:f30aaa6f09630e0f2054e175d2a4579eb22866435a58c7e71943a2df3e56a18d88ba6a49994d99469810ba0a495d1643`. The string before _:_ refers to vector iv |
+| aes-256-cbc     | Consequatur quis veniam natus ut qui. | e.g.: `f5596c8aa3bfaf03882554760518e4b7:f30aaa6f54e175d2a4579eb228[... ...]9469810ba0a495d1643`. The string before _:_ refers to vector iv |
 
 In the case of mode="aes-256-cbc", the payload must contains an extra attribute: `object_id` with the value of the [Object](Object) which knows the secret.
 
