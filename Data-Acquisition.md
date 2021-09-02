@@ -115,7 +115,14 @@ E.g:
 ```
 
 ## Phase 4 : Automatic Identification and Data Capture (AIDC)
-AIDC preprocessor is _beta_ and expect to deals with images preprocessing to identify objects, faces and facial expressions.
+AIDC preprocessor expect to deals with images preprocessing to identify objects, faces and facial expressions.
+
+AIDC modes are the following :
+| Mode                         |                 Purpose               |
+| ---------------------------- | ------------------------------------- |
+| faceExpressionRecognition    | Identify the best match expression (neutral | happy | sad | angry | fearful | disgusted | surprised) from the 1st face detected in the image |
+| genderRecognition    | Identify the gender (male | female) from the 1st face detected in the image |
+| ageRecognition    | Identify the age from the 1st face detected in the image  |
 
 
 E.g: 
