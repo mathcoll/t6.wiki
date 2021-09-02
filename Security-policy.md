@@ -11,12 +11,14 @@
 * t6 is using multiple private certificates to run __DKIM on email sending__,  Firebase __FCM certificate__;
 
 ## Authentification process
-* Authentification process is not allowing wrong password and is sending an email to registered users when _4_ invalid credentials are used within a 1 hour window.
+* Authentification process is not allowing wrong password and is sending an email message to registered users when `4` invalid credentials are used within a `1 hour` window.
 * Please note that during authentication process, the user IP address (v4 and/or v6) can be logged on the user account for sattistic purpose.
 * Authentication in t6 is available in 3 modes:
     * a matching username+passwords for credentials;
     * a valid Key+Secret temporary and revokable token;
-    * or a refresh token process. All of these modes generates a signed JWT from the server and can be used fo a limited time.
+    * or a refresh token process.
+
+All of these modes generates a signed JWT from the server and can be used fo a limited time.
 
 ## Session duration
 Sessions on _t6_ is using JWT short life Bearer tokens. Session last 5 minutes before token expires itself. Additionally, during authentication process a _refreshToken_ is provided by _t6_ (this token last 24hours) giving the ability to refresh the token.

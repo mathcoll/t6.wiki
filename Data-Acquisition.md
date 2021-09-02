@@ -154,7 +154,7 @@ __Note :__ A Fusion is processed only when at least one measurement is available
 ![t6 Data Fusion](https://user-images.githubusercontent.com/209785/129477725-4cb200d0-b8ff-4c4d-8421-b9b783dca9de.png)
 
 ### Data Fusion requirements
-Data Fusion require few settings on your ressources :
+Data Fusion require few settings on your resources :
 * First, each [Flow](Flow) needs to set their "track_id" attribute refering to their Primary [Flow](Flow).
 * Then, each [Flow](Flow) needs to set their own Time To Live (TTL) that will be used in the preprocessor and Fusion-Buffer before expiration - default buffer duration: 1 hour.
 * Finaly, by adding [Datapoints](Datapoints), Buffer is populated.
