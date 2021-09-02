@@ -30,7 +30,7 @@ Please have a look at the options in _settings-hostname.js_, there are some secr
 > Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## t6 as a startup service (Linux)
-There are probably better way and more modern service implementation. Please sahre any alternative options.
+There are probably better way and more modern service implementation. Please share any alternative options.
 
 _Note:_ :sparkles: Any more elegant way to manage server enviroment is welcome. :-)
 
