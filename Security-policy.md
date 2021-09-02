@@ -4,7 +4,7 @@
 * POSTing your [Datapoints](Datapoints) timeseries allows __encrypted payloads__ (aes-256-cbc only yet; with a shared secret, no public key yet);
 * POSTing your [Datapoints](Datapoints) timeseries allows both __signed + encrypted payloads__;
 * Optionally, __signature and/or encryption can be required__ from a [Flow](Flow);
-* Using [aes-256-cbc Preprocessor](Data-Acquisition#phase-4--transformation-processors) will allows to store encrypted data in timeseries; but prevent you from [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA) as _t6_ wouldn't be able to read your data :-)
+* Using [aes-256-cbc Preprocessor](Data-Acquisition#transformation-processors) will allows to store encrypted data in timeseries; but prevent you from [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA) as _t6_ wouldn't be able to read your data :-)
 * Rule based events can send data to __Mqtt using encryption__;
 * User __passwords are bcrypt-hashed__ in database; at least not in clear;
 * User __passwords recovery__ process is secured, but still can be improved when the User set it's own password and Post data;

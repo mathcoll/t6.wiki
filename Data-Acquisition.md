@@ -5,12 +5,13 @@ Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an arra
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
-During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#phase-4--transformation-processors)_, _[convertion](#phase-4--convertion-processors)_, _[sanitization](#phase-4--sanitization-processors)_, _[validation](#phase-4--validation-processors)_ and _[Automatic identification and data capture (AIDC)](#phase-4--automatic-identification-and-data-capture-AIDC)_.
+During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
 ## Phase 1-3 : Filter and securize
 
 
-## Phase 4 : Transformation processors
+## Phase 4 : Processors Modules
+### Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The available transformers are the following:
 
@@ -42,7 +43,7 @@ E.g:
 ]
 ```
 
-## Phase 4 : Convertion processors
+### Convertion processors
 The convert preprocessor is a very simple unit converter for the main following units:
 * time
 * distance
@@ -64,7 +65,7 @@ E.g:
     ]
 ```
 
-## Phase 4 : Sanitization processors
+### Sanitization processors
 The sanitize preprocessor is aiming to make sure the value is using the expected [Datatype](Data-Types).
 
 _Note_: This sanitization is forced from _t6_ according to the [Flow](Flow), but it can also be added manually if you'd manually need to sanitize prior any other processor.
@@ -86,7 +87,7 @@ E.g:
 "data_type": "e7dbdc23-5fa8-4083-b3ec-bb99c08a2a35",
 ```
 
-## Phase 4 : Validation processors
+### Validation processors
 Validation on preprocessor aims to validate the value sent to _t6_ and/or reject from any storage in case the value does not pass validation _test_.
 Validation allows [Decision Rule](Decision-Rule) to follow up on the value.
 
@@ -117,7 +118,7 @@ E.g:
 ]
 ```
 
-## Phase 4 : Automatic Identification and Data Capture (AIDC)
+### Automatic Identification and Data Capture (AIDC)
 AIDC preprocessor expect to deals with images preprocessing to identify objects, faces and facial expressions.
 
 AIDC modes are the following :
