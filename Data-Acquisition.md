@@ -208,7 +208,7 @@ E.g:
 
 The available algorithms list is the following:
 
-| Algorithms Name            |     Expected [Data-Type](Data-Types)  |                                                         |
+| Algorithms Name            |     Expected [Data-Type](Data-Types)  | Fusion processing                                       |
 | -------------------------- | ------------------------------------- | ------------------------------------------------------- |
 | average                    | Float                                 | This will use a uniform `1` weight on each measure      |
 | average_weighted           | Float                                 | This will use a custom weight from the _Flow_           |
@@ -220,7 +220,7 @@ The available algorithms list is the following:
 | jpda                       |                                       |                                                         |
 
 ## Phase 6 : Automate
-Described into [Dedicated Decision-Rule section](Decision-Rule)
+Described into [dedicated Decision-Rule section](Decision-Rule)
 
 ## Phase 7,8 : Saving measures
 There are 2 options to store measures on _t6_:
@@ -228,4 +228,4 @@ There are 2 options to store measures on _t6_:
 * on [InfluxData Cloud](InfluxData-Cloud-Storage);
 
 ## Phase 9 : Analyse
-Analysing measurzes is not actually part of _Preprocessor_. It is described into [Dedicated EDA section](Exploratory-Data-Analysis-EDA)
+Analysing measurzes is not actually part of _Preprocessor_. It is described into [dedicated EDA section](Exploratory-Data-Analysis-EDA)

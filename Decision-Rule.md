@@ -11,7 +11,6 @@ The fact is actually the payload POSTed to [Datapoints](Datapoints) endpoint. Th
 * **longitude**: (optional) longitude coming from your payload
 * **object_id**: (optional) Object uuid-v4 from the payload
 * **text**: (optional) Object text meta from the payload
-* **user_id**: Your own user id (uuid-v4)
 * **value**: The measurement/value from the payload
 
 # Conditions matching operators
