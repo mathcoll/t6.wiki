@@ -1,5 +1,5 @@
 _t6_ Data Integration is a process done in 8 distinct phases - and the nineth phase refers to the data analysis itself.
-![t6 Data integration process](https://user-images.githubusercontent.com/209785/129479968-e03bdc05-a9c4-4015-898a-f0fa29945be5.png)
+![t6 Data integration process](https://user-images.githubusercontent.com/209785/131905389-ad49a29a-a7e6-4885-82a9-454f93688597.png)
 
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
