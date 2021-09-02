@@ -7,6 +7,9 @@ Payload `preprocessor` is overwritting the Flow when both are having the attribu
 
 During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#phase-4--transformation-processors)_, _[convertion](#phase-4--convertion-processors)_, _[sanitization](#phase-4--sanitization-processors)_, _[validation](#phase-4--validation-processors)_ and _[Automatic identification and data capture (AIDC)](#phase-4--automatic-identification-and-data-capture-AIDC)_.
 
+## Phase 1-3 : Filter and securize
+
+
 ## Phase 4 : Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The available transformers are the following:
@@ -214,3 +217,14 @@ The available algorithms list is the following:
 | nearest_neighbors          |                                       |                                                         |
 | pda                        |                                       |                                                         |
 | jpda                       |                                       |                                                         |
+
+## Phase 6 : Automate
+Described into [Dedicated Decision-Rule section](Decision-Rule)
+
+## Phase 7,8 : Saving measures
+There are 2 options to store measures on _t6_:
+* on t6 server directly;
+* on [InfluxData Cloud](InfluxData-Cloud-Storage);
+
+## Phase 9 : Analyse
+Analysing measurzes is not actually part of _Preprocessor_. It is described into [Dedicated EDA section](Exploratory-Data-Analysis-EDA)
