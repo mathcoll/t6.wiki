@@ -14,6 +14,6 @@
 Sessions on _t6_ is using JWT short life Bearer tokens. Session last 5 minutes before token expires itself. Additionally, during authentication process a _refreshToken_ is provided by _t6_ (this token last 24hours) giving the ability to refresh the token.
 
 ## Data hosting
-t6 on Saas is hosting data in Europe. And 2 alternatives are available to bypass this behaviour :
+[t6 on Saas](https://api.internetcollaboratif.info/) is hosting data in Europe. And 2 alternatives are available to bypass this behaviour :
 * POSTing your [Datapoints](Datapoints) using `save: false` in the payload AND customizing the [InfluxData Cloud Storage](InfluxData-Cloud-Storage) so that you can have a different data location external to _t6_
 * Installing your own _t6_ wherever you wants using this Github repository
