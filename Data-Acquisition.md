@@ -228,4 +228,4 @@ There are 2 options to store measures on _t6_:
 * on [InfluxData Cloud](InfluxData-Cloud-Storage);
 
 ## Phase 9 : Analyse
-Analysing measurzes is not actually part of _Preprocessor_. It is described into [dedicated EDA section](Exploratory-Data-Analysis-EDA)
+Analysing measures is not actually part of _Preprocessor_. It is described into [dedicated EDA section](Exploratory-Data-Analysis-EDA)
