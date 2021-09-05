@@ -1,3 +1,8 @@
+[![#Data Integration](https://img.shields.io/badge/%23-Data%20Integration-brightgreen)](https://github.com/topics/Data%20Integration)
+[![#Data Acquisition](https://img.shields.io/badge/%23-Data%20Acquisition-brightgreen)](https://github.com/topics/Data%20Acquisition)
+[![#Preprocessor](https://img.shields.io/badge/%23-preprocessor-brightgreen)](https://github.com/topics/preprocessor)
+[![#AIDC](https://img.shields.io/badge/%23-aidc-brightgreen)](https://github.com/topics/aidc)
+
 _t6_ Data Integration is a process done in 8 distinct phases - and the nineth phase refers to the data analysis itself.
 ![t6 Data integration process](https://user-images.githubusercontent.com/209785/131905389-ad49a29a-a7e6-4885-82a9-454f93688597.png)
 

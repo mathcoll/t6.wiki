@@ -58,12 +58,16 @@ Once the setting are done, you can initialize the influxDb databases:
 
 ```console
 CREATE DATABASE "t6"
+Then opt 1:
 CREATE RETENTION POLICY "quota7d" on "t6" DURATION 7d REPLICATION 1 SHARD DURATION 1d
+
+or opt 2:
+CREATE RETENTION POLICY "quota4w" on "t6" DURATION 4w REPLICATION 1 SHARD DURATION 1d
 ```
 Database will contains the following measurements:
 * _data_: All timeseries for measures; 
 * _events_: events happening in t6 Api; not really used, except for few logs;
-* _requests_: Allows to manage quotas and limits; this is the one using the _quota7d_ retention policy
+* _requests_: Allows to manage quotas and limits; this is the one using the _quota7d_ or _quota4w_ retention policy
 
 
 ## t6 Troobleshooting after installation
