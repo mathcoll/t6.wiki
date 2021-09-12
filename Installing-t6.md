@@ -1,7 +1,7 @@
 ## Install dependencies
 t6 require the following packages running:
 * [Influxdb](https://docs.influxdata.com/influxdb/v1.8/introduction/install/) - v1.8.x are known to be working fine.
-* [Telegraf](https://docs.influxdata.com/telegraf/v1.18/introduction/installation/) *optional* - v1.18 is known to be working fine.
+* [Telegraf](https://docs.influxdata.com/telegraf/v1.18/introduction/installation/) *optional* - v1.[18-19] are known to be working fine.
 * [nodejs](https://nodejs.org/en/) - the latest available version should be great
 * [npm](https://github.com/npm/npm) - the latest available version should be great
 
@@ -67,8 +67,7 @@ CREATE RETENTION POLICY "quota4w" on "t6" DURATION 4w REPLICATION 1 SHARD DURATI
 Database will contains the following measurements:
 * _data_: All timeseries for measures; 
 * _events_: events happening in t6 Api; not really used, except for few logs;
-* _requests_: Allows to manage quotas and limits; this is the one using the _quota7d_ or _quota4w_ retention policy
-
+* _requests_: Allows to manage quotas and limits; this is the one using the _quota7d_ or _quota4w_ retention policy. The appropriate setting must be set on the `influxSettings.retentionPolicies` enviroment variable.
 
 ## t6 Troobleshooting after installation
 Q: ```sudo /etc/init.d/t6 start``` does not return any output, what should I do?
