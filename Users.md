@@ -10,11 +10,11 @@ During user creation process the _role_ is set (and hardcoded) to _free_ and can
 
 | Resources        |     Quota for `free` users     |
 | ---------------- | ------------------------------ |
-| objects          | 1                              |
-| flows            | 1                              |
+| objects          | 5                              |
+| flows            | 2                              |
 | rules            | 1                              |
-| tokens           | 1                              |
+| tokens           | 10                             |
 | snippets         | 2                              |
 | dashboards       | 1                              |
 | uis              | 2                              |
-| api calls        | 9999999                        |
+| api calls        | 9999                           |
