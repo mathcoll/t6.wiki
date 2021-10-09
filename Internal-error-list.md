@@ -49,80 +49,93 @@ Please file a bug in case the error returned by Api is not listed.
 | 4053                 | 401           | Forbidden ??                   | Provided resource  identifier in the url does not belong to the correct user or resource cannot be found. |
 | 4054                 | 412           | Precondition Failed            |  |
 | 4055                 | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
-
+| 4056                 | 400           | Bad Request                    | Permission must be greater than 600! |
+| 4057                 | 429           | Too Many Requests              | Too Many Requests: Over Quota! |
 
 ## Jobs
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 5000                |               |   |                            |
 
 
 ## Mqtts
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 6000                |               |   |                            |
 
 
 ## News
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 7000                |               |   |                            |
 
 
 ## Notifications
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 8000                |               |   |                            |
 
 
 ## Objects
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 9000                |               |   |                            |
 
 
 ## Ota
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 10000                |               |   |                            |
 
 
 ## Pwa
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 11000                |               |   |                            |
 
 
 ## Rules
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 12000                |               |   |                            |
 
 ## Snippets
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 13000                |               |   |                            |
 
 
 ## Sources
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 14000                |               |   |                            |
 
 
 ## UIs
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 15000                |               |   |                            |
 
 ## Units
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 16000                |               |   |                            |
 
 
 ## Users
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 0000                |               |   |                            |
+| 17050               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
+| 17051               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
+| 17150               | 403           | Forbidden                      | The provided credentials (login+pass) are not correct. |
+| 17250               | 403           | Forbidden                      | No user found or no password set yet. |
+| 17329               | 429           | Too Many Requests: Over Quota! | |
+| 17330               | 429           | Too Many Requests: Over Quota! | |
+| 17331               | 501           | Not Implemented - Server Error | Server Error |
+| 17350               | 403           | Forbidden                      | The provided credentials (login+pass) are not correct. |
+| 17450               | 403           | Forbidden                      | Invalid Refresh Token. |
+| 17550               | 400           | Forbidden                      | Required param grant_type and/or username+password needs to be defined. |
+| 17850               | 403           | Forbidden                      | Invalid Refresh Token, because it is expired. |
+| 17851               | 403           | Forbidden                      | Invalid Refresh Token, because it is expired and user is not valid. |
+
 

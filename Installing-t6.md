@@ -25,7 +25,46 @@ rename "db-hostname.json" according to your server _hostname_.
 $ hostname
 ```
 
-Please have a look at the options in _settings-hostname.js_, there are some secrets to be customized.
+## t6 configuration
+Please have a look at the options in _settings-hostname.js_
+
+### Mqtt settings
+These settings refers to Mqtt configuration. 
+
+### Session settings
+Please make sure `secret` is a random text you define - hopefully it does not have any litteral sense.
+
+### JWT
+Please make sure `secret` is a random text you define - hopefully it does not have any litteral sense.
+
+### Http settings
+
+### Logs settings
+
+### Email settings
+
+### Database settings - Storage
+
+### Quota settings
+
+### Localization settings
+
+### pushSubscription
+
+### Trackings
+
+### IFTTT settings
+
+### OTA settings
+
+### Image processing
+
+### t6queue
+
+### custom units
+
+### Data Fusion
+
 
 > Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
