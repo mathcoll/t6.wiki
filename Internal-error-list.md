@@ -73,13 +73,19 @@ Please file a bug in case the error returned by Api is not listed.
 ## Notifications
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 8000                |               |   |                            |
+| 8052                | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
+| 8053                | 500           | Internal Error                 | Error rendering a newsletter. |
+| 8054                | 403           | Forbidden                      | User is undefined. |
+| 8055                | 404           | Not Found                      | Resources was not found. |
 
 
 ## Objects
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 9000                |               |   |                            |
+| 9271                | 404           | Not Found                      | Resource UI was not found on that Object. |
+| 9272                | 404           | Not Found                      | Resource Object was not found or does nos belong to user. |
+| 9273                | 404           | Not Found                      | Object is not found on network. |
+| 9332                | 404           | Not Found                      | Resource to be edited or deleted was not found. |
 
 
 ## Ota
