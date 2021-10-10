@@ -55,8 +55,8 @@ Please file a bug in case the error returned by Api is not listed.
 ## Jobs
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 5000                |               |   |                            |
-
+| 5058                | 404           | Not Found                      | Resource was not found. |
+| 5059                | 401           | Unauthorized                   | Provided resource  identifier in the url does not belong to the correct user or resource cannot be found. |
 
 ## Mqtts
 | Internal Error code | Https Status  | Error message                  | Description  |
