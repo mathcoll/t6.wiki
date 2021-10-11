@@ -74,14 +74,15 @@ There are probably better way and more modern service implementation. Please sha
 _Note:_ :sparkles: Any more elegant way to manage server enviroment is welcome. :-)
 
 You can add the server running as a service, tested with Ubuntu and Debian:
-* First: install the server as service:
+* First: edit the service config file for systemd and the install t6 as a service:
 
 ```console
-$ sudo ln -s /home/mathieu/Projets/current/internetcollaboratif.info/t6/etc/systemd/system/t6.service /etc/systemd/system/
+$ vi t6/etc/systemd/system/t6.service
+$ sudo ln -s /var/www/t6/etc/systemd/system/t6.service /etc/systemd/system/
 $ systemctl enable t6
 ```
 
-* And then, start _t6_ using:
+* Finally, start _t6_ using:
 
 ```console
 $ systemctl start t6
@@ -112,7 +113,7 @@ Database will contains the following measurements:
 ## t6 Troobleshooting after installation
 Q: ```sudo /etc/init.d/t6 start``` does not return any output, what should I do?
 
-A: Try to set chmod +x to file /var/www/t6/bin/www and then, have a look at log files. Please note "logLevel" should be "LOG|DEBUG|INFO|WARNING|ERROR" to turn on ALL debug mode.
+A: deprecated question as the service should be now started using systemd. BTW, try to set chmod +x to file /var/www/t6/bin/www and then, have a look at log files. Please note "logLevel" should be "LOG|DEBUG|INFO|WARNING|ERROR" to turn on ALL debug mode.
 
 Q: Do I need to install sqlite3?
 
