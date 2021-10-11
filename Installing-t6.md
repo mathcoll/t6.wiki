@@ -77,19 +77,14 @@ You can add the server running as a service, tested with Ubuntu and Debian:
 * First: install the server as service:
 
 ```console
-$ sudo ln -s /var/www/t6/etc/init.d/t6 /etc/init.d/t6
+$ sudo ln -s /home/mathieu/Projets/current/internetcollaboratif.info/t6/etc/systemd/system/t6.service /etc/systemd/system/
+$ systemctl enable t6
 ```
 
 * And then, start _t6_ using:
 
 ```console
-$ sudo /etc/init.d/t6 (re)start|stop|status
-```
-
-* Finally, set the service to run at startup: 
-
-```console
-$ sudo update-rc.d t6 defaults
+$ systemctl start t6
 ```
 
 ## t6 timeseries settings
