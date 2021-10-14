@@ -91,7 +91,9 @@ Please file a bug in case the error returned by Api is not listed.
 ## Ota
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 10000                |               |   |                            |
+| 10001               | 500           | Bad Request                    |              |
+| 10002               | 404           | Not Found                      | Resource was not found. |
+| 10003               | 412           | Precondition Failed            | Build is required first |
 
 
 ## Pwa
