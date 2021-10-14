@@ -6,7 +6,7 @@ Please file a bug in case the error returned by Api is not listed.
 ## Dashboards
 | Internal Error code  | Https Status  | Error message                  | Description  |
 | :---                 |          ---: |             :---:              | :---         |
-| 1329                 | 429           | Too Many Requests: Over Quota! | |
+| 1329                 | 429           | Too Many Requests              | Over Quota! |
 | 1330                 | 409           | Bad Request                    | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
 | 1332                 | 404           | Not Found                      | Resource to be deleted was not found. |
 | 1340                 | 404           | Not Found                      | Resource was found at first and then it suddently become unfound and cannot be updated ; this error should really never happens. |
@@ -50,7 +50,7 @@ Please file a bug in case the error returned by Api is not listed.
 | 4054                 | 412           | Precondition Failed            |  |
 | 4055                 | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
 | 4056                 | 400           | Bad Request                    | Permission must be greater than 600! |
-| 4057                 | 429           | Too Many Requests              | Too Many Requests: Over Quota! |
+| 4057                 | 429           | Too Many Requests              | Over Quota! |
 
 ## Jobs
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -91,41 +91,61 @@ Please file a bug in case the error returned by Api is not listed.
 ## Ota
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 10000                |               |   |                            |
+| 10001               | 500           | Bad Request                    |              |
+| 10002               | 404           | Not Found                      | Resource was not found. |
+| 10003               | 412           | Precondition Failed            | Build is required first |
 
 
 ## Pwa
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 11000                |               |   |                            |
+| 11271               | 404           | Not Found                      | Resource was not found: the provided "list" is not valid. |
 
 
 ## Rules
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 12000                |               |   |                            |
+| 12001               | 409           | Bad Request                    |              |
+| 12329               | 429           | Too Many Requests              | Over Quota!  |
+| 12271               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is not valid. |
+| 12272               | 401           | Forbidden                      | Resource Rule was not found or does nos belong to user. |
+| 12273               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is valid but something goes wrong. |
 
 ## Snippets
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 13000                |               |   |                            |
-
+| 13329               | 429           | Too Many Requests              | Over Quota!  |
+| 13055               | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
+| 13271               | 404           | Not Found                      | Resource was not found: the provided "snippet_id" is not valid. |
+| 13272               | 401           | Forbidden                      | Resource Rule was not found or does nos belong to user. |
+| 13273               | 404           | Not Found                      | Resource was not found: the provided "snippet_id" is valid but something goes wrong. |
 
 ## Sources
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 14000                |               |   |                            |
+| 14271               | 404           | Not Found                      | Resource was not found: the provided "source_id" is not valid. |
+| 14471               | 404           | Not Found                      | Resource was not found: the "root_source_id" is not valid. |
+| 14472               | 404           | Not Found                      | Resource was not found: the provided "root_source_id" is valid but couldn'd update source. |
+| 14473               | 404           | Not Found                      | Resource was not found: the provided "source_id" is valid but couldn'd update source. |
+| 14056               | 405           | Method Not Allowed             | |
+| 14272               | 401           | Forbidden                      | Resource Source was not found or does nos belong to user. |
+| 14274               | 403           | Unauthorized                   | Action is not authorized for your account. |
 
 
 ## UIs
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 15000                |               |   |                            |
+| 15271               | 404           | Not Found                      | Resource was not found: the provided "ui_id" is not valid. |
+| 15329               | 429           | Too Many Requests              | Over Quota!  |
+| 15055               | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
+| 15271               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is not valid. |
+| 15272               | 401           | Forbidden                      | Resource Rule was not found or does nos belong to user. |
 
 ## Units
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 16000                |               |   |                            |
+| 16052               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
+| 16271               | 404           | Not Found                      | Resource was not found: the provided "unit_id" is not valid. |
 
 
 ## Users
@@ -135,13 +155,11 @@ Please file a bug in case the error returned by Api is not listed.
 | 17051               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 | 17150               | 403           | Forbidden                      | The provided credentials (login+pass) are not correct. |
 | 17250               | 403           | Forbidden                      | No user found or no password set yet. |
-| 17329               | 429           | Too Many Requests: Over Quota! | |
-| 17330               | 429           | Too Many Requests: Over Quota! | |
-| 17331               | 501           | Not Implemented - Server Error | Server Error |
+| 17329               | 429           | Too Many Requests              | Over Quota! |
+| 17330               | 429           | Too Many Requests              | Over Quota! |
+| 17331               | 501           | Not Implemented                | Server Error |
 | 17350               | 403           | Forbidden                      | The provided credentials (login+pass) are not correct. |
 | 17450               | 403           | Forbidden                      | Invalid Refresh Token. |
 | 17550               | 400           | Forbidden                      | Required param grant_type and/or username+password needs to be defined. |
 | 17850               | 403           | Forbidden                      | Invalid Refresh Token, because it is expired. |
 | 17851               | 403           | Forbidden                      | Invalid Refresh Token, because it is expired and user is not valid. |
-
-
