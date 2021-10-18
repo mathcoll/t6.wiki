@@ -8,10 +8,10 @@ Today the implementation is still in progress but give the opportunity to begin 
 ## Head and Tail
 Those 2 common method of Data Exploration are self-explanatory. They just returns the top _n_ bottom or top Datapoints from database.
 
-## (to come later) List Distinct Facts
+## List Distinct Facts :collision: not detailed
 
 
-## (to come later) List Distinct Categories
+## List Distinct Categories :collision: not detailed
 
 
 # Graphical output
