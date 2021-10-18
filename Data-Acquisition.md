@@ -56,7 +56,7 @@ The convert preprocessor is a very simple unit converter for the main following 
 * volume
 * storage
 * things
-* temperature :collision:
+* temperature :collision: not implemented
 
 E.g: 
 ```json
