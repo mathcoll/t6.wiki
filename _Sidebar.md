@@ -12,8 +12,8 @@
 1. Other Resources
     - [Datapoints](Datapoints)
     - [Users](Users)
-    - [UIs](UIs) :collision: not implemented
-    - [Mqtt Topic](Mqtt-Topic) :collision: not implemented
+    - [UIs](UIs) :collision: not detailed
+    - [Mqtt Topic](Mqtt-Topic) :collision: not detailed
 1. Referentials
     - [Data-Types](Data-Types)
     - [Units](Units)
