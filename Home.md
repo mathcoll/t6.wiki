@@ -30,7 +30,7 @@ More details on [Data-Acquisition, Preprocessor and Sensor Data Fusion](Data-Acq
 This timeserie is the main storage of each Datapoints coming inito _t6_.
 Every series in Database is having its own [Data-Types](Data-Types) according to the measurements you needs. And Data storage remain an option on _t6_ in case you are mainly expecting to trigger actions from rules, you just need to explicitly tell _t6_ to `save: false` on the Payload.
 
-## (3) Optional InfluxData Cloud
+## 3 (optional) InfluxData Cloud
 An additional Data storage is available (as beta) and allows to store your measurements onto a secondary tsDb. The setting can be set directly on the [Flow](Flow) or from the Payload when adding new Datapoint.
 Beta here means it has only been tested on the InfluxData Cloud storage.
 More details on [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
