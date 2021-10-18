@@ -27,3 +27,13 @@ Sessions on _t6_ is using JWT short life Bearer tokens. Session last 5 minutes b
 [t6 on Saas](https://api.internetcollaboratif.info/) is hosting data in Europe. And 2 alternatives are available to bypass this behaviour :
 * POSTing your [Datapoints](Datapoints) using `save: false` in the payload AND customizing the [InfluxData Cloud Storage](InfluxData-Cloud-Storage) so that you can have a different data location external to _t6_
 * Installing your own _t6_ wherever you wants using this Github repository
+
+## CWE - Common Weakness Enumeration
+t6 tend to follow [Common Weakness Enumeration](http://cwe.mitre.org/) list.
+Here are the specific declarative list of mitigation efforts completed on t6:
+* The HTTP header "x-powered-by" is disabled in the responses
+* [CWE-778](https://cwe.mitre.org/data/definitions/778.html) Different levels of debugging are supported.
+* [CWE-523](https://cwe.mitre.org/data/definitions/523.html) [CWE-311](https://cwe.mitre.org/data/definitions/311.html) [WE-319](https://cwe.mitre.org/data/definitions/319.html) All routes which transmit sensitive info use SSL.
+* [CWE-312](https://cwe.mitre.org/data/definitions/312.html) [CWE-319](https://cwe.mitre.org/data/definitions/319.html) The passwords, keys or certificates are not stored in clear files.
+* [CWE-521](https://cwe.mitre.org/data/definitions/521.html) The users are forced to enter a strong password. :warn: partially completed, only frontend.
+* [CWE-272](https://cwe.mitre.org/data/definitions/272.html) [CWE-284](https://cwe.mitre.org/data/definitions/284.html) All new requests (not login users) have the least privilege possible.

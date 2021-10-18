@@ -82,6 +82,7 @@ Please file a bug in case the error returned by Api is not listed.
 ## Objects
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
+| 9329                | 429           | Too Many Requests              | Over Quota!  |
 | 9271                | 404           | Not Found                      | Resource UI was not found on that Object. |
 | 9272                | 404           | Not Found                      | Resource Object was not found or does nos belong to user. |
 | 9273                | 404           | Not Found                      | Object is not found on network. |

@@ -4,6 +4,7 @@ t6 require the following packages running:
 * [Telegraf](https://docs.influxdata.com/telegraf/v1.18/introduction/installation/) *optional* - v1.[18-19] are known to be working fine.
 * [nodejs](https://nodejs.org/en/) - the latest available version should be great
 * [npm](https://github.com/npm/npm) - the latest available version should be great
+* [mosquitto](https://mosquitto.org/) - *optional* - v1.4.15 is known to be working fine.
 
 Note that t6 is able to store Datapoints also to [InfluxData Cloud Storage](InfluxData-Cloud-Storage) - so influxDb become optional in that context, but still strongly recommanded.
 
@@ -29,21 +30,55 @@ $ hostname
 Please have a look at the options in _settings-hostname.js_
 
 ### Mqtt settings
-These settings refers to Mqtt configuration. 
+These settings refers to Mqtt configuration.
+Mqtt refers to Mosquitto installation and remain optional. The purpose of Mqtt on _t6_ is to publish events that can be consumed for multiple Objects/Devices.
+The feature is not activated on _t6 Saas_ - but can be configured on Premise.
+* mqttHost: is the host IP or domain name to connect Mosquitto
+* mqttPort: is the port (unsigned integer), usually 1883
+* mqttRoot: is the default mosquitto topic root where messages should be published to
+* mqttInfo: is the relative (to root) where t6 is publishing it self messages
 
 ### Session settings
-Please make sure `secret` is a random text you define - hopefully it does not have any litteral sense.
+All the settings related to server sessions:
+* secret: a keyboard-cat secret string that should remain secret to you only. :-)
+* sessionDuration: duration (seconds) of cookie persistence
+* store: configuration of the cookie storage
+* sessionSettings: configuration of the session
+* cookie: configuration of the cookie
+* staticOptions: duration (days) of static files persistence
 
 ### JWT
-Please make sure `secret` is a random text you define - hopefully it does not have any litteral sense.
+All the settings related to server JsonWebToken:
+* expiresInSeconds: Jwt duration (seconds)
+* refreshExpiresInSeconds: Jwt refresh-token duration (seconds)
+* secret: a keyboard-cat secret string that should remain secret to you only. :-)
+* algorithms: a list of algorithms to be used in the jwt ciphering
 
 ### Http settings
+All the settings related to http(s) server:
+* timeoutDuration: server timeout duration - in seconds
 
 ### Logs settings
+* logFormat: Output format of logs in the console/files. It can take the following values : "combined", "common", "dev", "combined", "tiny" or "short"
+* logLevel: The level of output log ; A string that contains all expected levels separated with a pipe (|) char. The values can be combined from the following: "WARNING|ERROR|LOG|INFO";
+* logAccessFile: Absolute or relative path to log file for Access
+* logErrorFile: Absolute or relative path to log file for Errors
+* logDateFormat: log date format using a momentjs syntax : e.g.: "DD/MMM/YYYY:H:mm:ss ZZ"
 
 ### Email settings
+_t6_ can send email to users, using the following parameters:
+* from: The default sender email address
+* bcc: The default BCC adress to receive New account in your Admin inbox
+* mailhost: Your Smtp server - e.g.: "smtp.domain.com.invalid"
+* mailauth: Your Smtp credentials
+* mailDKIMCertificate: The DKIM cetificate private file - absolute file is better and hopefully outside t6 directory
+* Note that Dkim might require additional transporter details that are details on the sample `setting-hostname.js file`.
 
 ### Database settings - Storage
+_t6_ is storing timeseries data to:
+* influxdb: Hopefully `true` as you want to store timeseries to local inflluxdb ; note this parameter remain optional and you can configure an external influxdata server for flexibility
+* telegraf: optionally true if you have setup a telegraf server
+* sqlite3: Should remain `false` as SQLite is deprecated
 
 ### Quota settings
 
