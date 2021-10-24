@@ -6,7 +6,9 @@ t6 require the following packages running:
 * [npm](https://github.com/npm/npm) - the latest available version should be great
 * [mosquitto](https://mosquitto.org/) - *optional* - v1.4.15 is known to be working fine.
 
-Note that t6 is able to store Datapoints also to [InfluxData Cloud Storage](InfluxData-Cloud-Storage) - so influxDb become optional in that context, but still strongly recommanded.
+> Note that t6 is able to store Datapoints also to [InfluxData Cloud Storage](InfluxData-Cloud-Storage) - so influxDb become optional in that context, but still strongly recommanded.
+
+> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## Install t6
 _Do not use sudo/root to install t6, this is not necessary_, and so, not recommended.
@@ -81,27 +83,56 @@ _t6_ is storing timeseries data to:
 * sqlite3: Should remain `false` as SQLite is deprecated
 
 ### Quota settings
+Quota is an _object_ defining quantoties of each resources allowed to be set by users depending on their role.
+See the example on the sample file.
 
 ### Localization settings
+Localization is an _object_ with only 2 attributes: `latitude`, and `longitude`. They are used on rule engine to calaculate dafault daylight on t6.
 
 ### pushSubscription
+* gcmAPIKey: this is the GCM Api key provided by Google in order to send push notifications
+* vapidDetails: an _object_ to customize the sender private+public keys as well as the subject (usually the sender email adress)
+* TTL: default Time To Live for notification sent
 
 ### Trackings
+* 
 
 ### IFTTT settings
+:sos: :collision: Please note Ifttt is on beta and not fully implemented.
+* apiUrl: t6 callback url
+* realtimeApi: an _object_ containing default Ifttt api parameters
+* serviceKey: Your own Ifttt service Key provided by Ifttt
+* serviceClientId: Your own Ifttt service ClientId provided by Ifttt
+* serviceSecret: Your own Ifttt service Secret provided by Ifttt
 
 ### OTA settings
+* build_dir: usually an absolute path where the Arduino file are being build before sent Over The Air
+* arduino_binary_cli: absolute path of the ̀`arduino-cli` executable
+* python3: absolute path of the ̀`python3` executable
+* espota_py: absolute path of the ̀`espota.py` python file
+* config: absolute path of the ̀`.arduino15/arduino-cli.yaml` file
+* fqbn: default [fqbn](https://arduino.github.io/arduino-cli/0.19/FAQ/#whats-the-fqbn-string) string
+* defaultPort: default Ota port number
 
 ### Image processing
-
+This section is defining an _object_ with 2 attributes: `image_dir`and `models_dir`.
+* image_dir: The folder where images can be stored, must be writable by t6
+* models_dir: the folder containing the models
+	
 ### t6queue
+* db: absolute path to the queue database (a SQLite file)
 
 ### custom units
+* db: absolute path to the custom units database
 
 ### Data Fusion
+* activated: a boolean to activate or disable the fusion
 
+### Twilio
+* accountSid: Your Account SID from www.twilio.com/console
+* authToken: Your Auth Token from www.twilio.com/console
+* from: Your Tilio sender number
 
-> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## t6 as a startup service (Linux)
 There are probably better way and more modern service implementation. Please share any alternative options.
