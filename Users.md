@@ -17,4 +17,4 @@ During user creation process the _role_ is set (and hardcoded) to _free_ and can
 | snippets         | 2                              |
 | dashboards       | 1                              |
 | uis              | 2                              |
-| api calls        | 9999                           |
+| api calls (1 week period window )        | 9999                           |

@@ -31,9 +31,13 @@ Sessions on _t6_ is using JWT short life Bearer tokens. Session last 5 minutes b
 ## CWE - Common Weakness Enumeration
 t6 tend to follow [Common Weakness Enumeration](http://cwe.mitre.org/) list.
 Here are the specific declarative list of mitigation efforts completed on t6:
+
 * The HTTP header "x-powered-by" is disabled in the responses
-* [CWE-778](https://cwe.mitre.org/data/definitions/778.html) Different levels of debugging are supported.
-* [CWE-523](https://cwe.mitre.org/data/definitions/523.html) [CWE-311](https://cwe.mitre.org/data/definitions/311.html) [WE-319](https://cwe.mitre.org/data/definitions/319.html) All routes which transmit sensitive info use SSL.
+* [CWE-223](https://cwe.mitre.org/data/definitions/223.html) [CWE-778](https://cwe.mitre.org/data/definitions/778.html) All authentication activities (successful or not) are being logged, at any level of debugging
+* [CWE-223](https://cwe.mitre.org/data/definitions/223.html) [CWE-778](https://cwe.mitre.org/data/definitions/778.html) All administrative activities (successful or not) are being logged, at any level of debugging
+* [CWE-272](https://cwe.mitre.org/data/definitions/272.html) [CWE-284](https://cwe.mitre.org/data/definitions/284.html) All new requests (not login users) have the least privilege possible.
 * [CWE-312](https://cwe.mitre.org/data/definitions/312.html) [CWE-319](https://cwe.mitre.org/data/definitions/319.html) The passwords, keys or certificates are not stored in clear files.
 * [CWE-521](https://cwe.mitre.org/data/definitions/521.html) The users are forced to enter a strong password. :warn: partially completed, only frontend.
-* [CWE-272](https://cwe.mitre.org/data/definitions/272.html) [CWE-284](https://cwe.mitre.org/data/definitions/284.html) All new requests (not login users) have the least privilege possible.
+* [CWE-523](https://cwe.mitre.org/data/definitions/523.html) [CWE-311](https://cwe.mitre.org/data/definitions/311.html) [WE-319](https://cwe.mitre.org/data/definitions/319.html) All routes which transmit sensitive info use SSL.
+* [CWE-778](https://cwe.mitre.org/data/definitions/778.html) All critical errors being logged, at any level of debugging.
+* [CWE-778](https://cwe.mitre.org/data/definitions/778.html) Different levels of debugging are supported.

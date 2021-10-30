@@ -67,7 +67,7 @@ Please file a bug in case the error returned by Api is not listed.
 ## News
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
-| 7000                |               |   |                            |
+| 7055                | 404           | Not Found                      | Resources was not found. |
 
 
 ## Notifications
