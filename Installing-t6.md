@@ -22,11 +22,11 @@ The following files (on `./data/` folder) are based on the environement, accordi
 :sparkles: On linux, to identify your hostname, you can run the command ```hostname```.
 
 ```console
-rename "settings-hostname.js" according to your server _hostname_ and edit the file following [detailed settings](#t6-configuration).
+rename "settings-hostname.js" according to your server _hostname_ 
 rename "sensors-hostname.js" according to your server _hostname_ - this file is optional and define some server sensors to send data to t6.
 rename "*-hostname.js" according to your server _hostname_.
 ```
-
+and edit the file `settings-hostname.js` following [detailed settings](#t6-configuration).
 
 ## t6 configuration
 Please have a look at the options in _settings-hostname.js_
