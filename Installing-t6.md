@@ -8,25 +8,25 @@ t6 require the following packages running:
 
 > Note that t6 is able to store Datapoints also to [InfluxData Cloud Storage](InfluxData-Cloud-Storage) - so influxDb become optional in that context, but still strongly recommanded.
 
-> Once _t6_ is installed and running, please let us know you are using t6 on your server - Repository [author email can be found on pakage file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
+> Once _t6_ is installed and running, please let us know you are using t6 on your server - [author email can be found on package file](https://github.com/mathcoll/t6/blob/master/package.json). :-)
 
 ## Install t6
 _Do not use sudo/root to install t6, this is not necessary_, and so, not recommended.
-
 ```console
 $ git clone https://github.com/mathcoll/t6.git & cd ./t6
 $ npm install
-Then, on the `./data/` folder : 
-rename "settings-hostname.js" according to your server _hostname_ and edit the file.
-rename "rules-hostname.js" according to your server _hostname_.
-rename "sensors-hostname.js" according to your server _hostname_.
-rename "db-hostname.json" according to your server _hostname_.
 ```
-:sparkles: On linux, to identify your hostname, you can run the following command:
+
+The following files (on `./data/` folder) are based on the environement, according to the server hostname :
+
+:sparkles: On linux, to identify your hostname, you can run the command ```hostname```.
 
 ```console
-$ hostname
+rename "settings-hostname.js" according to your server _hostname_ and edit the file following [detailed settings](#t6-configuration).
+rename "sensors-hostname.js" according to your server _hostname_ - this file is optional and define some server sensors to send data to t6.
+rename "*-hostname.js" according to your server _hostname_.
 ```
+
 
 ## t6 configuration
 Please have a look at the options in _settings-hostname.js_
@@ -120,6 +120,7 @@ This section is defining an _object_ with 2 attributes: `image_dir`and `models_d
 * models_dir: the folder containing the models
 	
 ### t6queue
+:collision deprecated
 * db: absolute path to the queue database (a SQLite file)
 
 ### custom units
