@@ -100,6 +100,7 @@ _Operators_ allows to compare the value of _Facts_ and so determine when the _Ru
 * email
 * httpWebhook
 * serial
+* annotate: This trigger action is used on [Data-annotation](Data-annotation) process and require an additional `category_id` on its event parameters.
 * sms: _TODO_
 * Ifttt: _TODO_
 * slackMessage: _TODO_
