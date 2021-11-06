@@ -24,3 +24,4 @@
     - [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA)
     - [Data-Acquisition Preprocessor & Data Fusion](Data-Acquisition)
     - [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
+    - [Data-annotation](Data-annotation)
