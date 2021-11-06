@@ -42,4 +42,5 @@ More details on [Decision Rule](Decision-Rule).
 ## 5 Data Analysis
 _t6_ is mostly dedicated on Data. This tools provide the User details to summarize main characteristics from [Datapoints](Datapoints).
 More details on [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA).
+Some additonal analysis might come later using [Data-annotation](Data-annotation) and labelling feature.
 
