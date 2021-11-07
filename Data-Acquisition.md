@@ -13,6 +13,10 @@ Payload `preprocessor` is overwritting the Flow when both are having the attribu
 During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
 ## Phase 1-3 : Filter and securize
+* Signature aims to make sure the payload originated from the expected source and has not been tampered.
+* Encryption aims to make sure only _t6_ api is able to read the content of the payload.
+
+The two first steps (sigature & encryption) can be combined together. Any payload that does not fit either signature validation or encryption read will be rejected and not performed in the Data Integration process.
 
 
 ## Phase 4 : Processors Modules
