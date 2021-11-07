@@ -6,20 +6,21 @@
 _t6_ Data Integration is a process done in 8 distinct phases - and the nineth phase refers to the data analysis itself.
 ![t6 Data integration process](https://user-images.githubusercontent.com/209785/131905389-ad49a29a-a7e6-4885-82a9-454f93688597.png)
 
+## Phase 1-3 : Filter and securize
+* _Signature validation_ aims to make sure the payload originated from the expected source and has not been tampered.
+* _Encryption_ aims to make sure only _t6_ api is able to read the content of the payload.
+
+The two first steps (sigature & encryption) can be combined together. On the third step, any payload that does not fit either signature validation or encryption read will be rejected and not performed in the Data Integration process.
+
+
+## Phase 4 : Processors Modules
+
 Each [Flow](Flow) can contain the `preprocessor` attribute (optional) as an array of preprocessor(s).
 Or, by adding a [Datapoints](Datapoints), the payload can have this _preprocessor_ attribute as well.
 Payload `preprocessor` is overwritting the Flow when both are having the attribute.
 
 During phase _4_, preprocessor can do several modifications and controls on measures: _[transformation](#transformation-processors)_, _[convertion](#convertion-processors)_, _[sanitization](#sanitization-processors)_, _[validation](#validation-processors)_ and _[Automatic identification and data capture (AIDC)](#automatic-identification-and-data-capture-AIDC)_.
 
-## Phase 1-3 : Filter and securize
-* Signature aims to make sure the payload originated from the expected source and has not been tampered.
-* Encryption aims to make sure only _t6_ api is able to read the content of the payload.
-
-The two first steps (sigature & encryption) can be combined together. Any payload that does not fit either signature validation or encryption read will be rejected and not performed in the Data Integration process.
-
-
-## Phase 4 : Processors Modules
 ### Transformation processors
 Incoming values posted to [Flow](Flow)s can be modified by 1 or multiple preprocessor(s). So before it comes to the _Rule engine_ and before any storage on TimeseriesDb.
 The available transformers are the following:
