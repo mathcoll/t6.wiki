@@ -37,6 +37,7 @@ More details on [InfluxData Cloud Storage](InfluxData-Cloud-Storage).
 
 ## 4 Rule Engine & Outputs
 The concept behind Decision Rule is simply to trigger actions based on values measured. Several Rules can be triggered from a single measurement - using an ordered sequence.
+Rules can also be used on [Data-annotation](Data-annotation) context to classify datapoints.
 More details on [Decision Rule](Decision-Rule).
 
 ## 5 Data Analysis
