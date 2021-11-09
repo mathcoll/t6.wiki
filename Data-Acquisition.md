@@ -230,7 +230,7 @@ The available algorithms list is the following:
 | jpda                       |                                       |                                                         |
 
 ## Phase 6 : Automate
-Described into [dedicated Decision-Rule section](Decision-Rule)
+Described into dedicated [Decision-Rule section](Decision-Rule) as well as in [Data-annotation](Data-annotation) section.
 
 ## Phase 7,8 : Saving measures
 There are 2 options to store measures on _t6_:
