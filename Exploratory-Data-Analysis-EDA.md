@@ -21,10 +21,13 @@ This graph is not yet accurate, but it aims to illustrate the intent. :-) any su
 ![exploration-frequency](https://user-images.githubusercontent.com/209785/100387298-0e334c00-3028-11eb-8a97-69c003d59245.png)
 
 ## Loess
-![exploration-loess](https://user-images.githubusercontent.com/209785/102655632-e8a2e980-4172-11eb-9b1b-498f6a936c71.png)
+![exploration-loess](https://user-images.githubusercontent.com/209785/141436812-5f3a9aec-51c4-4c6f-8239-7a4da6becbfc.png)
+
+## Plot line
+![Line](https://user-images.githubusercontent.com/209785/141436810-64d507b9-abf0-46da-b17a-7b7a8980fc88.png)
 
 ## Boxplot
-![exploration-boxplot](https://user-images.githubusercontent.com/209785/100387072-6c136400-3027-11eb-917f-7ddc06d6ffcd.png)
+![exploration-boxplot](https://user-images.githubusercontent.com/209785/141436805-80278603-a0a4-4497-b838-a08f107e8ad1.png)
 
 # TimeSeries decomposition
-(to come later) _Supporting t6 or even better helping implement features is very welcome_. Please refers to [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md) in case you would like to help :-)
+(:collision: to come later) _Supporting t6, or even better helping implement features is very welcome_. Please refers to [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md) in case you would like to help :-)
