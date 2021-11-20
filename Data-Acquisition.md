@@ -4,7 +4,7 @@
 [![#AIDC](https://img.shields.io/badge/%23-aidc-brightgreen)](https://github.com/search?q=%22Automatic+identification+and+data+capture%22&type=wikis)
 
 _t6_ Data Integration is a process done in 8 distinct phases - and the nineth phase refers to the data analysis itself.
-![t6 Data integration process](https://user-images.githubusercontent.com/209785/131905389-ad49a29a-a7e6-4885-82a9-454f93688597.png)
+![t6 Data integration process](https://user-images.githubusercontent.com/209785/142742385-463b4439-8d57-4c22-ab60-a0362e6bf6b1.png)
 
 ## Phase 1-3 : Filter and securize
 * _Signature validation_ aims to make sure the payload originated from the expected source and has not been tampered.
@@ -161,7 +161,7 @@ A TTL of 60 (seconds) should be good enough ; but it may vary according to your 
 
 __Note :__ A Fusion is processed only when at least one measurement is available (and not expired) in Buffer.
 
-![t6 Data Fusion](https://user-images.githubusercontent.com/209785/129477725-4cb200d0-b8ff-4c4d-8421-b9b783dca9de.png)
+![t6 Data Fusion](https://user-images.githubusercontent.com/209785/142742904-5a75360c-d032-40fb-ba65-255ba6c79cfc.png)
 
 ### Data Fusion requirements
 Data Fusion require few settings on your resources :

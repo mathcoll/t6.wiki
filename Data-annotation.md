@@ -1,4 +1,4 @@
-Data-annotation is the process of classify [Datapoints](Datapoints) on their [Flow](Flow)s. _t6_ is using `categories`to classify data.
+_t6_ is focused on timeseries, Data-annotation process is classifying [Datapoints](Datapoints) from [Flow](Flow)s using `categories`.
 Annotations and Categories are going to be used in the [Exploratory Data Analysis](Exploratory-Data-Analysis-EDA) process.
 
 ## Categories
@@ -7,8 +7,9 @@ Users on t6 can customize their own Categories - and there are constraints on th
 There is no process of approval on the annotations.
 
 ## Annotations
-Data-annotation can be associated to [Datapoints](Datapoints) using the following 2 processes:
+Data-annotation can be associated to [Datapoints](Datapoints) using any of the following processes:
 1. Adding manually an annotation with the specific annotation Api endpoint. This hand process is strong but require manual annotation.
 1. Adding annotations programmatically from a [Decision Rule](Decision-Rule) during [Datapoint](Datapoints) creation.
 
-Each annotation is having a start and an end time, as well as the category_id associated to.
+Each annotation are set for a range of date/time, so the category_id associated to the Annotation can be defined on a specific timespan.
+Both process are expecting to handle large datasets.
