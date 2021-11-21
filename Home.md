@@ -4,7 +4,7 @@
 _t6_ is a "Data-first" IoT platform to connect physical Objects with time-series DB and perform Data Analysis.
 
 ## 6 main Resources
-- [Object](Object)s that reprensent your physical devices.
+- [Object](Object)s that represent your physical devices.
 - [Flow](Flow)s that contains a serie of measures and customize signature + encryption.
 - [Dashboard](Dashboard)s to visualize your important measures.
 - [Snippet](Snippet)s inside Dashboards to visualize and graph your data measures.

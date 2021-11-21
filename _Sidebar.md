@@ -2,7 +2,7 @@
 1. [Installing t6](Installing-t6)
 1. [Internal errors](Internal-error-list)
 1. [Repository structure](Repository-structure)
-1. 6 main Resources
+1. Six main Resources
     - [Object](Object)
     - [Flow](Flow)
     - [Dashboard](Dashboard)
@@ -25,3 +25,4 @@
     - [Data-Acquisition Preprocessor & Data Fusion](Data-Acquisition)
     - [InfluxData Cloud Storage](InfluxData-Cloud-Storage)
     - [Data-annotation](Data-annotation)
+    - [Five data concepts](Five-data-concepts)
