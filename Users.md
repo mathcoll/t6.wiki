@@ -21,7 +21,7 @@ During user creation process the _role_ is set (and hardcoded) to _free_ and can
 | api calls (1 week period window )        | 9999                           |
 
 
-## User Authentication
+## User Authentication
 There are multiple Authentication grant_types on _t6_:
 * Auth using the user credentials (username and password) `password` ; this is the default type when grant_type attribute is not POSTed on the payload.
 * Auth using a custom AccessToken `access_token` ; by default AccessToken are 24 hours valid. AccessToken can be revoked.
