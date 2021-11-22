@@ -19,3 +19,13 @@ During user creation process the _role_ is set (and hardcoded) to _free_ and can
 | uis              | 2                              |
 | categories       | 20                             |
 | api calls (1 week period window )        | 9999                           |
+
+
+## User Authentication
+There are multiple Authentication grant_types on _t6_:
+* Auth using the user credentials (username and password) `password` ; this is the default type when grant_type attribute is not POSTed on the payload.
+* Auth using a custom AccessToken `access_token` ; by default AccessToken are 24 hours valid. AccessToken can be revoked.
+* And the last type is the `refresh_token`. This type expect the provided jwt to extend by a default duration.
+
+The autentication process is generating a JWT valid for a short time : 5 minutes.
+Attached to this Jwt, a `refresh_token` is returned on the Auth payload and remain valid for 24 hours.
