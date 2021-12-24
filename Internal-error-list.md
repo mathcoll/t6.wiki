@@ -132,6 +132,17 @@ Please file a bug in case the error returned by Api is not listed.
 | 14272               | 401           | Forbidden                      | Resource Source was not found or does nos belong to user. |
 | 14274               | 403           | Unauthorized                   | Action is not authorized for your account. |
 
+## Stories
+| Internal Error code | Https Status  | Error message                  | Description  |
+| :---                |          ---: |             :---:              | :---         |
+| 18051               | 404           | Not Found                      | Resource to be deleted was not found. |
+| 18056               | 405           | Method Not Allowed             |  |
+| 18057               | 412           | Precondition Failed            |  |
+| 18058               | 404           | Not found                      | No datapoint stored yet by that Story. |
+| 18059               | 500           | Internal Error                 | Something went wrong on the server to find your datapoints. |
+| 18055               | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
+| 18056               | 404           | Not found                      |  |
+| 18057               | 429           | Too Many Requests              | Over Quota! |
 
 ## UIs
 | Internal Error code | Https Status  | Error message                  | Description  |
