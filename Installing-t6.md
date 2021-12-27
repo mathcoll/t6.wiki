@@ -66,6 +66,7 @@ All the settings related to http(s) server:
 * logAccessFile: Absolute or relative path to log file for Access
 * logErrorFile: Absolute or relative path to log file for Errors
 * logDateFormat: log date format using a momentjs syntax : e.g.: "DD/MMM/YYYY:H:mm:ss ZZ"
+* logAudit: Boolean to activate/disable the audit logs on events measurements
 
 ### Email settings
 _t6_ can send email to users, using the following parameters:
