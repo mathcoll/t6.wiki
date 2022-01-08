@@ -76,7 +76,7 @@ Please file a bug in case the error returned by Api is not listed.
 | 8052                | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 | 8053                | 500           | Internal Error                 | Error rendering a newsletter. |
 | 8054                | 403           | Forbidden                      | User is undefined. |
-| 8055                | 404           | Not Found                      | Resources was not found. |
+| 8055                | 204           | No Content                     | Resources was not found. |
 
 
 ## Objects
