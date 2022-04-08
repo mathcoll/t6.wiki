@@ -1,1 +1,1 @@
-Snippets refers to small component containing a [dashboard](Dashboard). Multiple variety are available and the library aim to growth regularly.
+This page have been moved to official [t6 blog](https://www.internetcollaboratif.info/features/snippet/)

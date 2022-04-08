@@ -1,2 +1,1 @@
-# Dashboards to graph, draw, and monitor
-Dashboard includes one or many [Snippets](Snippet) to visualize your [Datapoints](Datapoint). You can create as many dashboards as you like - depending on your [User role](Users).
+This page have been moved to official [t6 blog](https://www.internetcollaboratif.info/features/dashboard/)

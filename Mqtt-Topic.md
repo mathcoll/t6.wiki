@@ -1,1 +1,1 @@
-# Mqtt, to communicate
+This page have been moved to official [t6 blog](https://www.internetcollaboratif.info/features/mqtt-topic/)
