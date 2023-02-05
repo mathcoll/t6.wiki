@@ -163,6 +163,7 @@ Please file a bug in case the error returned by Api is not listed.
 ## Users
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
+| 1029                | 307           | Temporary Redirect             | 2FA/OTP requested and the One Time Password has been sent by email. |
 | 17050               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 | 17051               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 | 17150               | 403           | Forbidden                      | The provided credentials (login+pass) are not correct. |
