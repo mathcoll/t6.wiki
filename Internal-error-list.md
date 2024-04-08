@@ -2,6 +2,11 @@ t6 api is handling regular Http Status codes. Additionally, in some cases, t6 ca
 
 Please file a bug in case the error returned by Api is not listed.
 
+## Audits
+| Internal Error code  | Https Status  | Error message                  | Description  |
+| :---                 |          ---: |             :---:              | :---         |
+| 2158                 | 404           | Not found                      | |
+| 2259                 | 500           | Internal Error                 | |
 
 ## Dashboards
 | Internal Error code  | Https Status  | Error message                  | Description  |
@@ -30,7 +35,6 @@ Please file a bug in case the error returned by Api is not listed.
 | 3051                 | 404           | Not Found                      | Resource to be deleted was not found. |
 | 3052                 | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 
-
 ## Exploration
 | Internal Error code  | Https Status  | Error message                  | Description  |
 | :---                 |          ---: |             :---:              | :---         |
@@ -39,7 +43,6 @@ Please file a bug in case the error returned by Api is not listed.
 | 4058                 | 404           | Not found                      | No datapoint stored yet or not enougth data on storage. Some EDA require several measurements, and generate an error if requirement is not met. |
 | 4059                 | 412           | Precondition Failed            | Datatype mismatch. Something went wrong on the server to find your datapoints. |
 | 4060                 | 500           | Internal Error                 | Something went wrong on the server. |
-
 
 ## Flows
 | Internal Error code  | Https Status  | Error message                  | Description  |
@@ -58,17 +61,38 @@ Please file a bug in case the error returned by Api is not listed.
 | 5058                | 404           | Not Found                      | Resource was not found. |
 | 5059                | 401           | Unauthorized                   | Provided resource  identifier in the url does not belong to the correct user or resource cannot be found. |
 
+## Models
+| Internal Error code | Https Status  | Error message                  | Description  |
+| :---                |          ---: |             :---:              | :---         |
+| 14001               | 409           |   |                            |
+| 14056               | 409           |   |                            |
+| 14057               | 412           |   |                            |
+| 14058               | 412           |   |                            |
+| 14059               | 412           |   |                            |
+| 14185               | 412           |   |                            |
+| 14186               | 412           |   |                            |
+| 14187               | 412           |   |                            |
+| 14188               | 412           |   |                            |
+| 14189               | 412           |   |                            |
+| 14190               | 412           |   |                            |
+| 14271               | 404           |   |                            |
+| 14272               | 401           |   |                            |
+| 14273               | 404           |   |                            |
+| 14274               | 404           |   |                            |
+| 14275               | 404           |   |                            |
+| 14276               | 412           |   |                            |
+| 14277               | 500           |   |                            |
+| 14329               | 429           |   |                            |
+
 ## Mqtts
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
 | 6000                |               |   |                            |
 
-
 ## News
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
 | 7055                | 404           | Not Found                      | Resources was not found. |
-
 
 ## Notifications
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -77,7 +101,6 @@ Please file a bug in case the error returned by Api is not listed.
 | 8053                | 500           | Internal Error                 | Error rendering a newsletter. |
 | 8054                | 403           | Forbidden                      | User is undefined. |
 | 8055                | 204           | No Content                     | Resources was not found. |
-
 
 ## Objects
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -88,7 +111,6 @@ Please file a bug in case the error returned by Api is not listed.
 | 9273                | 404           | Not Found                      | Object is not found on network. |
 | 9332                | 404           | Not Found                      | Resource to be edited or deleted was not found. |
 
-
 ## Ota
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
@@ -96,12 +118,10 @@ Please file a bug in case the error returned by Api is not listed.
 | 10002               | 404           | Not Found                      | Resource was not found. |
 | 10003               | 412           | Precondition Failed            | Build is required first |
 
-
 ## Pwa
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
 | 11271               | 404           | Not Found                      | Resource was not found: the provided "list" is not valid. |
-
 
 ## Rules
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -111,6 +131,7 @@ Please file a bug in case the error returned by Api is not listed.
 | 12271               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is not valid. |
 | 12272               | 401           | Forbidden                      | Resource Rule was not found or does nos belong to user. |
 | 12273               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is valid but something goes wrong. |
+| 12274               | 404           | Not Found                      | Resource was not found: the provided "rule_id" is valid but something goes wrong. |
 
 ## Snippets
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -136,13 +157,14 @@ Please file a bug in case the error returned by Api is not listed.
 | Internal Error code | Https Status  | Error message                  | Description  |
 | :---                |          ---: |             :---:              | :---         |
 | 18051               | 404           | Not Found                      | Resource to be deleted was not found. |
+| 18052               | 401           | Forbidden                      |  |
 | 18056               | 405           | Method Not Allowed             |  |
-| 18057               | 412           | Precondition Failed            |  |
-| 18058               | 404           | Not found                      | No datapoint stored yet by that Story. |
-| 18059               | 500           | Internal Error                 | Something went wrong on the server to find your datapoints. |
 | 18055               | 409           | Precondition Failed            | Meta version conflict, the Api payload is providing a meta.revision which differs from the revision in database. |
 | 18056               | 404           | Not found                      |  |
 | 18057               | 429           | Too Many Requests              | Over Quota! |
+| 18058               | 404           | Not found                      | No datapoint stored yet by that Story. |
+| 18059               | 500           | Internal Error                 | Something went wrong on the server to find your datapoints. |
+| 18060               | 412           | Precondition Failed            |  |
 
 ## UIs
 | Internal Error code | Https Status  | Error message                  | Description  |
@@ -158,7 +180,6 @@ Please file a bug in case the error returned by Api is not listed.
 | :---                |          ---: |             :---:              | :---         |
 | 16052               | 401           | Unauthorized                   | Action is not authorized for your account, Admin only. |
 | 16271               | 404           | Not Found                      | Resource was not found: the provided "unit_id" is not valid. |
-
 
 ## Users
 | Internal Error code | Https Status  | Error message                  | Description  |
