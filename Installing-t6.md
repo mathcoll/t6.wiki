@@ -128,12 +128,16 @@ This section is defining an _object_ with 2 attributes: `image_dir`and `models_d
 * db: absolute path to the custom units database
 
 ### Data Fusion
-* activated: a boolean to activate or disable the fusion
+* activated: a boolean to activate or disable the feature
 
 ### Twilio
 * accountSid: Your Account SID from www.twilio.com/console
 * authToken: Your Auth Token from www.twilio.com/console
 * from: Your Tilio sender number
+
+### openAISettings
+* activated: a boolean to activate or disable the feature
+* apiKey: Your Account apiKey from www.openai.com
 
 
 ## t6 as a startup service (Linux)
